@@ -1,0 +1,1945 @@
+<!-- ... existing code ... -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EXCLUSIVE SPORTS CLUB | RIXOS PREMIUM SEAGATE — Fitness Booking</title>
+  <!-- Google Fonts: Oswald, Teko, Playfair Display, Inter & Cairo (Arabic) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&family=Oswald:ital,wght@0,500;0,700;1,700&family=Playfair+Display:wght@600;700&family=Teko:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome for crisp fitness icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- QRious for instant QR Code generation -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0B0B0D',
+            charcoal: '#15161A',
+            cardDark: '#191A1F',
+            gold: '#D49B27',
+            goldLight: '#E5B13A',
+            goldDark: '#A87718'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            display: ['Oswald', 'Cairo', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            arabic: ['Cairo', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0B0B0D;
+      color: #F5F5F5;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(212, 155, 39, 0.12), transparent 35%),
+        radial-gradient(circle at 88% 92%, rgba(212, 155, 39, 0.10), transparent 35%);
+    }
+    html[lang="ar"] body {
+      font-family: 'Cairo', 'Inter', sans-serif;
+    }
+    html[lang="ar"] .font-display {
+      font-family: 'Cairo', 'Oswald', sans-serif;
+      font-style: normal !important;
+    }
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #E5B13A 0%, #D49B27 55%, #A87718 100%);
+    }
+    .gold-btn {
+      background: linear-gradient(135deg, #E5B13A 0%, #D49B27 60%, #B5821C 100%);
+      color: #0B0B0D;
+      transition: all 0.2s ease;
+    }
+    .gold-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(212, 155, 39, 0.35);
+      filter: brightness(1.06);
+    }
+    .gold-btn:disabled {
+      background: #2A2B30;
+      color: #777;
+      cursor: not-allowed;
+    }
+    /* Slanted timeline badge matching poster design (adapts cleanly to LTR & RTL) */
+    .slant-time {
+      clip-path: polygon(0 0, 100% 0, 88% 100%, 0% 100%);
+    }
+    html[dir="rtl"] .slant-time {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 12% 100%);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-gold selection:text-obsidian min-h-screen flex flex-col">
+
+  <!-- TOP LUXURY BRAND HEADER -->
+  <header class="sticky top-0 z-40 bg-obsidian/95 backdrop-blur-md border-b border-gold/25">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-3 flex items-center justify-between gap-2">
+      <!-- Dual Brand Logos matching the posters -->
+      <div class="flex items-center gap-3 sm:gap-5 cursor-pointer" dir="ltr" onclick="resetToBookingView()">
+        <!-- EXCLUSIVE SPORTS CLUB SVG Emblem -->
+        <div class="flex flex-col items-center leading-none select-none">
+          <div class="flex items-center font-display italic font-bold text-lg sm:text-2xl tracking-tight text-white">
+            <span>E</span>
+            <!-- Signature Gold Lightning X -->
+            <svg class="w-5 h-5 sm:w-7 sm:h-7 -mx-0.5 text-gold inline-block" viewBox="0 0 40 36" fill="none">
+              <polygon points="4,2 15,2 21,14 14,14 23,34 11,19 17,19" fill="#E5B13A"/>
+              <polygon points="22,2 34,2 25,16 32,16 19,34 24,20 18,20" fill="#A87718"/>
+            </svg>
+            <span>CLUSIVE</span>
+          </div>
+          <span class="text-[9px] sm:text-[11px] font-bold tracking-[0.22em] text-gray-200 uppercase mt-0.5">SPORTS CLUB</span>
+        </div>
+
+        <!-- Vertical Gold Divider -->
+        <div class="h-8 sm:h-10 w-[1.5px] bg-gradient-to-b from-transparent via-gold to-transparent"></div>
+
+        <!-- RIXOS PREMIUM SEAGATE SVG Emblem -->
+        <div class="flex flex-col items-center leading-none select-none">
+          <div class="flex items-center font-serif font-semibold text-base sm:text-xl tracking-[0.22em] text-white">
+            <span>RI</span>
+            <span class="relative inline-flex items-center justify-center mx-0.5 text-white">
+              X
+              <svg class="w-2.5 h-2.5 absolute -top-1.5 text-gold" viewBox="0 0 16 16" fill="currentColor">
+                <polygon points="8,0 13,6 8,12 3,6"/>
+              </svg>
+            </span>
+            <span>OS</span>
+          </div>
+          <!-- Curved gold swoosh -->
+          <svg class="w-24 sm:w-32 h-1.5 my-0.5" viewBox="0 0 120 6" fill="none">
+            <path d="M2 4 Q60 0 118 4" stroke="#D49B27" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+          <span class="text-[8px] sm:text-[10px] font-semibold tracking-[0.24em] text-gray-300 uppercase">PREMIUM SEAGATE</span>
+        </div>
+      </div>
+
+      <!-- Right Controls: Language Toggle (AR / EN), My Pass, Coach Panel -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <button onclick="toggleLanguage()" id="langBtn" class="px-3 py-1.5 rounded-lg bg-gold/15 border border-gold text-xs sm:text-sm font-extrabold text-gold hover:bg-gold hover:text-obsidian transition flex items-center gap-1.5 shadow">
+          <i class="fa-solid fa-globe"></i>
+          <span id="langBtnText">عربي</span>
+        </button>
+
+        <button onclick="openMyBookingsModal()" class="relative px-2.5 sm:px-3.5 py-1.5 rounded-lg bg-cardDark border border-white/15 hover:border-gold/60 text-xs sm:text-sm font-semibold text-white flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-ticket text-gold"></i>
+          <span class="hidden sm:inline" data-i18n="myBookings">My Pass</span>
+          <span id="myBookingsBadge" class="hidden bg-gold text-obsidian text-[11px] font-extrabold px-1.5 py-0.2 rounded-full">0</span>
+        </button>
+
+        <button onclick="openAdminAuth()" class="px-2.5 sm:px-3.5 py-1.5 rounded-lg bg-cardDark border border-gold/40 hover:bg-gold hover:text-obsidian text-xs sm:text-sm font-bold text-gold flex items-center gap-1.5 transition">
+          <i class="fa-solid fa-lock"></i>
+          <span class="hidden md:inline" data-i18n="coachPanel">Coach Panel</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN GUEST BOOKING VIEW -->
+  <main id="guestView" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-8 space-y-6">
+
+    <!-- HERO BANNER MATCHING POSTER HEADER -->
+    <section class="relative overflow-hidden rounded-2xl bg-charcoal border border-gold/30 p-5 sm:p-8 shadow-2xl">
+      <!-- Decorative diagonal gold brush accent -->
+      <div class="pointer-events-none absolute -top-12 -right-12 w-48 h-48 bg-gradient-to-br from-gold/25 to-transparent rotate-45"></div>
+      <div class="pointer-events-none absolute -bottom-16 -left-16 w-56 h-56 bg-gradient-to-tr from-gold/15 to-transparent rotate-12"></div>
+
+      <div class="relative flex flex-col md:flex-row md:items-center justify-between gap-5">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold tracking-widest uppercase mb-2.5">
+            <i class="fa-solid fa-bolt"></i>
+            <span data-i18n="resortTag">RIXOS PREMIUM SEAGATE • EXCLUSIVE FITNESS</span>
+          </div>
+          <h1 class="font-display italic font-bold text-3xl sm:text-5xl tracking-tight uppercase leading-none">
+            <span class="text-white" data-i18n="heroDaily">DAILY</span>
+            <span class="text-gold" data-i18n="heroProgram">PROGRAM</span>
+          </h1>
+          <p class="mt-2 text-xs sm:text-sm font-bold tracking-[0.22em] text-gray-300 uppercase" data-i18n="heroMotto">
+            MOVE • SWEAT • ACHIEVE
+          </p>
+        </div>
+
+        <!-- View Official Poster & Quick Stats -->
+        <div class="flex flex-wrap items-center gap-3">
+          <button onclick="openPosterModal()" class="px-4 py-2.5 rounded-xl bg-obsidian/90 hover:bg-obsidian border border-gold/50 text-gold font-bold text-xs sm:text-sm flex items-center gap-2 transition shadow-lg">
+            <i class="fa-regular fa-image text-base"></i>
+            <span data-i18n="viewPosterBtn">View Daily Poster</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7-DAY HORIZONTAL SELECTOR -->
+    <section aria-label="Day of Week Selector" class="space-y-2.5">
+      <div class="flex items-center justify-between px-1">
+        <span class="text-xs font-bold uppercase tracking-widest text-gray-400" data-i18n="selectDay">SELECT DAY OF THE WEEK</span>
+        <span id="todayIndicator" class="text-xs font-semibold text-gold"></span>
+      </div>
+      <div id="dayTabsContainer" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- ACTIVE DAY HEADER & CATEGORY FILTER PILLS -->
+    <section class="bg-charcoal/90 border border-white/10 rounded-2xl p-4 sm:p-6 shadow-xl">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-white/10">
+        <div class="flex items-center gap-3">
+          <div class="gold-gradient-bg text-obsidian px-3.5 py-1.5 rounded-lg font-display font-bold text-lg sm:text-xl tracking-wider uppercase flex items-center gap-2 shadow">
+            <i class="fa-regular fa-calendar"></i>
+            <span id="activeDayTitle">SATURDAY</span>
+          </div>
+          <span id="classCountPill" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-white/10 text-gray-300">
+            9 Classes
+          </span>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="categoryFilters" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <button onclick="setCategoryFilter('ALL')" data-cat="ALL" class="cat-pill active px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catAll">All Classes</button>
+          <button onclick="setCategoryFilter('AQUA')" data-cat="AQUA" class="cat-pill px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catAqua">Aqua</button>
+          <button onclick="setCategoryFilter('STRENGTH')" data-cat="STRENGTH" class="cat-pill px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catStrength">Strength</button>
+          <button onclick="setCategoryFilter('ENERGY')" data-cat="ENERGY" class="cat-pill px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catEnergy">Cardio & Combat</button>
+          <button onclick="setCategoryFilter('MIND')" data-cat="MIND" class="cat-pill px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catMind">Mind & Body</button>
+          <button onclick="setCategoryFilter('KIDS')" data-cat="KIDS" class="cat-pill px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition" data-i18n="catKids">Kids & Teens</button>
+        </div>
+      </div>
+
+      <!-- TIMELINE SCHEDULE LIST -->
+      <div class="relative mt-5">
+        <!-- Vertical gold connector line -->
+        <div class="pointer-events-none absolute top-4 bottom-4 ltr:left-[11px] rtl:right-[11px] w-[2px] bg-gradient-to-b from-gold via-gold/60 to-gold/20"></div>
+
+        <div id="scheduleTimeline" class="space-y-3.5">
+          <!-- Class cards populated dynamically by JS -->
+        </div>
+      </div>
+
+      <!-- FEEL THE VIBE MOTIVATIONAL FOOTER INSIDE CARD -->
+      <div class="mt-6 pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-start">
+        <div class="flex items-center gap-2 text-gold font-display italic font-bold text-lg uppercase">
+          <i class="fa-solid fa-bolt"></i>
+          <span data-i18n="vibeBanner">FEEL THE VIBE — KEEP THE ENERGY UP!</span>
+        </div>
+        <span class="text-xs text-gray-400" data-i18n="privacyNote">Your reservation details remain strictly private to resort coaches.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- ADMIN / COACH PANEL VIEW (Hidden until Head Coach Passcode Verified) -->
+  <section id="adminView" class="hidden flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-6">
+    <div class="bg-charcoal border border-gold/40 rounded-2xl p-4 sm:p-6 shadow-2xl">
+      <!-- Top Bar with Head Coach Profile -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-white/10">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-full border-2 border-gold bg-obsidian flex items-center justify-center text-gold font-display font-bold text-xl">
+            TS
+          </div>
+          <div>
+            <div class="flex items-center gap-2 text-gold text-xs font-bold uppercase tracking-widest">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span data-i18n="verifiedCoachBadge">VERIFIED HEAD COACH ACCESS</span>
+            </div>
+            <h2 class="font-display italic font-bold text-xl sm:text-2xl text-white leading-tight" data-i18n="coachDashboardTitle">
+              COACH DASHBOARD — EXCLUSIVE SPORTS CLUB
+            </h2>
+            <p class="text-xs text-gray-400">RIXOS PREMIUM SEAGATE</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="openQrModal()" class="px-3.5 py-2.5 rounded-xl bg-obsidian border border-gold text-gold hover:bg-gold/15 font-bold text-xs sm:text-sm flex items-center gap-2 transition">
+            <i class="fa-solid fa-qrcode"></i>
+            <span data-i18n="guestQrBtn">Guest QR Code</span>
+          </button>
+          <button onclick="exportBookingsCSV()" class="gold-btn px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm flex items-center gap-2">
+            <i class="fa-solid fa-file-excel"></i>
+            <span data-i18n="exportCsvBtn">Export Excel (CSV)</span>
+          </button>
+          <button onclick="openPosterModal(true)" class="px-3.5 py-2.5 rounded-xl bg-cardDark border border-gold/50 text-gold hover:bg-gold/15 font-bold text-xs sm:text-sm flex items-center gap-2 transition">
+            <i class="fa-solid fa-upload"></i>
+            <span data-i18n="dayPostersBtn">Day Posters</span>
+          </button>
+          <button onclick="exitAdminView()" class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm transition">
+            <i class="fa-solid fa-arrow-left me-1"></i>
+            <span data-i18n="guestViewBtn">Guest View</span>
+          </button>
+          <button onclick="signOutCoach()" class="px-3 py-2.5 rounded-xl bg-red-500/15 hover:bg-red-500/30 border border-red-500/30 text-red-300 font-bold text-xs sm:text-sm transition" title="Lock Coach Panel">
+            <i class="fa-solid fa-lock"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- KPI Summary Row -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 my-5">
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5">
+          <div class="text-xs text-gray-400 font-semibold" data-i18n="kpiReservations">Total Reservations</div>
+          <div id="statTotalBookings" class="font-display font-bold text-2xl sm:text-3xl text-gold mt-1">0</div>
+        </div>
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5">
+          <div class="text-xs text-gray-400 font-semibold" data-i18n="kpiGuests">Total Guests (Pax)</div>
+          <div id="statTotalGuests" class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">0</div>
+        </div>
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5">
+          <div class="text-xs text-gray-400 font-semibold" data-i18n="kpiCheckedIn">Checked-In</div>
+          <div id="statCheckedIn" class="font-display font-bold text-2xl sm:text-3xl text-emerald-400 mt-1">0</div>
+        </div>
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5">
+          <div class="text-xs text-gray-400 font-semibold" data-i18n="kpiTopDay">Most Active Day</div>
+          <div id="statTopDay" class="font-display font-bold text-xl sm:text-2xl text-gold mt-1">—</div>
+        </div>
+      </div>
+
+      <!-- Admin Tabs: Bookings List vs Class Capacities & Security Settings -->
+      <div class="flex items-center gap-2 border-b border-white/10 pb-3 mb-4 overflow-x-auto no-scrollbar">
+        <button onclick="switchAdminTab('bookings')" id="adminTabBookingsBtn" class="shrink-0 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-gold text-obsidian" data-i18n="tabBookings">
+          Guest Bookings
+        </button>
+        <button onclick="switchAdminTab('capacities')" id="adminTabCapacitiesBtn" class="shrink-0 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-cardDark text-gray-300 hover:text-white" data-i18n="tabCapacities">
+          Class Capacities
+        </button>
+        <button onclick="switchAdminTab('team')" id="adminTabTeamBtn" class="shrink-0 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-cardDark text-gray-300 hover:text-white" data-i18n="tabSecurity">
+          Passcode & Security
+        </button>
+      </div>
+
+      <!-- TAB 1: BOOKINGS LIST -->
+      <div id="adminBookingsPanel">
+        <!-- Filters & Add Walk-in -->
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 mb-4">
+          <select id="adminFilterDay" onchange="renderAdminTable()" class="bg-obsidian border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white focus:border-gold outline-none">
+            <option value="ALL" data-i18n="allDaysOption">All Days of Week</option>
+            <option value="SATURDAY">SATURDAY / السبت</option>
+            <option value="SUNDAY">SUNDAY / الأحد</option>
+            <option value="MONDAY">MONDAY / الإثنين</option>
+            <option value="TUESDAY">TUESDAY / الثلاثاء</option>
+            <option value="WEDNESDAY">WEDNESDAY / الأربعاء</option>
+            <option value="THURSDAY">THURSDAY / الخميس</option>
+            <option value="FRIDAY">FRIDAY / الجمعة</option>
+          </select>
+
+          <input type="text" id="adminSearchInput" oninput="renderAdminTable()" data-i18n-placeholder="searchPlaceholder" placeholder="Search Guest Name, Room #, or Pass ID..." class="bg-obsidian border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-gray-500 focus:border-gold outline-none sm:col-span-2" />
+
+          <button onclick="openWalkInModal()" class="px-4 py-2.5 rounded-xl bg-gold/20 hover:bg-gold/30 border border-gold/60 text-gold font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition">
+            <i class="fa-solid fa-user-plus"></i>
+            <span data-i18n="addWalkInBtn">+ Add Walk-In</span>
+          </button>
+        </div>
+
+        <!-- Responsive Table -->
+        <div class="overflow-x-auto rounded-xl border border-white/10">
+          <table class="w-full text-start border-collapse text-sm">
+            <thead>
+              <tr class="bg-obsidian text-gold text-xs uppercase tracking-wider border-b border-white/10">
+                <th class="py-3 px-4" data-i18n="colRefId">Pass ID</th>
+                <th class="py-3 px-4" data-i18n="colDayTime">Day & Time</th>
+                <th class="py-3 px-4" data-i18n="colClass">Class</th>
+                <th class="py-3 px-4" data-i18n="colGuestName">Guest Name</th>
+                <th class="py-3 px-4" data-i18n="colRoom">Room #</th>
+                <th class="py-3 px-4" data-i18n="colPax">Pax</th>
+                <th class="py-3 px-4" data-i18n="colNotes">Notes / Phone</th>
+                <th class="py-3 px-4 text-center" data-i18n="colCheckIn">Check-In</th>
+                <th class="py-3 px-4 text-end" data-i18n="colAction">Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminBookingsBody" class="divide-y divide-white/10 bg-cardDark/60">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 2: CAPACITIES -->
+      <div id="adminCapacitiesPanel" class="hidden space-y-5">
+        <div class="bg-obsidian border border-white/10 rounded-xl p-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="font-bold text-white text-sm" data-i18n="capHeading">Max Spots Per Class</h3>
+              <p class="text-xs text-gray-400" data-i18n="capSub">Adjust maximum capacity for any class on the selected day.</p>
+            </div>
+            <select id="capDaySelect" onchange="renderCapacitiesEditor()" class="bg-cardDark border border-gold/40 rounded-lg px-3 py-2 text-xs font-bold text-gold outline-none">
+              <option value="SATURDAY">SATURDAY / السبت</option>
+              <option value="SUNDAY">SUNDAY / الأحد</option>
+              <option value="MONDAY">MONDAY / الإثنين</option>
+              <option value="TUESDAY">TUESDAY / الثلاثاء</option>
+              <option value="WEDNESDAY">WEDNESDAY / الأربعاء</option>
+              <option value="THURSDAY">THURSDAY / الخميس</option>
+              <option value="FRIDAY">FRIDAY / الجمعة</option>
+            </select>
+          </div>
+          <div id="capacitiesList" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: HEAD COACH PASSCODE & SECURITY SETTINGS -->
+      <div id="adminTeamPanel" class="hidden space-y-4">
+        <div class="bg-obsidian border border-gold/30 rounded-xl p-4 sm:p-5">
+          <h3 class="font-display font-bold text-lg text-white uppercase" data-i18n="secHeading">Head Coach Passcode Security</h3>
+          <p class="text-xs text-gray-400 mt-1" data-i18n="secSub">
+            Only staff with the Head Coach Passcode can unlock this dashboard, view guest names/room numbers, or export Excel reports. Guests scanning the link never see any personal details.
+          </p>
+
+          <form onsubmit="updateCoachPasscode(event)" class="mt-4 max-w-md space-y-3">
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1" data-i18n="newPassLabel">New Head Coach Passcode</label>
+              <input type="text" id="newPasscodeInput" required minlength="4" placeholder="e.g. RIXOS2026" class="w-full bg-cardDark border border-white/20 focus:border-gold rounded-xl px-4 py-2.5 text-sm text-white font-mono outline-none" />
+            </div>
+            <button type="submit" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider" data-i18n="updatePassBtn">
+              Update Passcode
+            </button>
+          </form>
+
+          <div class="mt-4 pt-3 border-t border-white/10 text-xs text-gray-400 flex items-center gap-2">
+            <i class="fa-solid fa-circle-info text-gold"></i>
+            <span><span data-i18n="activePassLabel">Current active passcode:</span> <strong id="currentPasscodeDisplay" class="text-gold font-mono">RIXOS2026</strong></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER SLOGAN BAR (Exact match to poster bottom bar: STAY ACTIVE | STAY STRONG | STAY YOU) -->
+  <footer class="mt-auto bg-obsidian border-t border-gold/25 py-4 px-4">
+    <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-4 sm:gap-10 text-xs sm:text-sm font-display font-bold tracking-widest uppercase text-gray-200">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-heart-pulse text-gold text-base"></i>
+        <span data-i18n="sloganActive">STAY ACTIVE</span>
+      </div>
+      <span class="text-gold/40 hidden sm:inline">|</span>
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-dumbbell text-gold text-base"></i>
+        <span data-i18n="sloganStrong">STAY STRONG</span>
+      </div>
+      <span class="text-gold/40 hidden sm:inline">|</span>
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-person-rays text-gold text-base"></i>
+        <span data-i18n="sloganYou">STAY YOU</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- MODALS -->
+  <!-- ========================================================= -->
+
+  <!-- 1. CLASS BOOKING MODAL -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-4">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+      <!-- Modal Header -->
+      <div class="gold-gradient-bg px-5 py-4 flex items-center justify-between text-obsidian">
+        <div>
+          <div class="text-[11px] font-extrabold uppercase tracking-widest opacity-80" data-i18n="reserveSpot">RESERVE YOUR SPOT</div>
+          <h3 id="modalClassTitle" class="font-display italic font-bold text-xl sm:text-2xl uppercase leading-tight">YOGA</h3>
+        </div>
+        <button onclick="closeBookingModal()" class="w-8 h-8 rounded-full bg-obsidian/15 hover:bg-obsidian/25 flex items-center justify-center text-obsidian font-bold transition">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Class Summary Pill -->
+      <div class="bg-obsidian px-5 py-3 border-b border-white/10 flex items-center justify-between text-xs sm:text-sm">
+        <div class="flex items-center gap-2 font-bold text-gold">
+          <i class="fa-regular fa-calendar"></i>
+          <span id="modalClassDay">SATURDAY</span>
+          <span>•</span>
+          <i class="fa-regular fa-clock"></i>
+          <span id="modalClassTime">07:30</span>
+        </div>
+        <span class="text-gray-300 font-semibold"><span id="modalSpotsLeft" class="text-gold font-bold">15</span> <span data-i18n="spotsLeft">Spots Left</span></span>
+      </div>
+
+      <!-- Booking Form -->
+      <form id="bookingForm" onsubmit="submitBooking(event)" class="p-5 space-y-4">
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+            <span data-i18n="guestNameLabel">Guest Full Name</span> <span class="text-gold">*</span>
+          </label>
+          <input type="text" id="guestNameInput" required data-i18n-placeholder="guestNamePlaceholder" placeholder="e.g. Ahmed Hassan" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 outline-none transition" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+              <span data-i18n="roomLabel">Room Number</span> <span class="text-gold">*</span>
+            </label>
+            <input type="text" id="roomNumberInput" required data-i18n-placeholder="roomPlaceholder" placeholder="e.g. 2410" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 outline-none transition" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5" data-i18n="guestsCountLabel">Guests</label>
+            <select id="paxSelect" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3 py-3 text-sm text-white outline-none transition">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
+            <span data-i18n="phoneLabel">Phone / WhatsApp or Notes (Optional)</span>
+          </label>
+          <input type="text" id="phoneInput" data-i18n-placeholder="phonePlaceholder" placeholder="+20 100 000 0000 / Special notes" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 outline-none transition" />
+        </div>
+
+        <button type="submit" id="confirmBookingSubmitBtn" class="w-full gold-btn py-3.5 rounded-xl font-display font-bold text-base uppercase tracking-wider shadow-lg flex items-center justify-center gap-2">
+          <i class="fa-solid fa-check-circle"></i>
+          <span data-i18n="confirmBookingBtn">CONFIRM BOOKING</span>
+        </button>
+      </form>
+
+      <!-- Instant Digital Boarding Pass Receipt View -->
+      <div id="bookingSuccessView" class="hidden p-6 text-center space-y-4">
+        <div class="w-14 h-14 rounded-full bg-emerald-500/20 border-2 border-emerald-400 text-emerald-400 flex items-center justify-center text-2xl mx-auto">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-2xl text-white uppercase" data-i18n="bookingConfirmed">BOOKING CONFIRMED!</h4>
+          <p class="text-xs text-gray-400 mt-1" data-i18n="presentPassNote">Please present this digital pass to the Exclusive Sports Club coach 5 minutes before class.</p>
+        </div>
+
+        <div class="bg-obsidian border border-gold/40 rounded-xl p-4 text-start space-y-2 text-xs sm:text-sm relative overflow-hidden">
+          <div class="flex justify-between">
+            <span class="text-gray-400" data-i18n="passClassLabel">Class:</span>
+            <span id="confirmClassTitle" class="font-bold text-gold">YOGA</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400" data-i18n="passDayTimeLabel">Day & Time:</span>
+            <span id="confirmDateTime" class="font-semibold text-white">SATURDAY • 07:30</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400" data-i18n="passIdLabel">Booking Pass ID:</span>
+            <span id="confirmRefId" class="font-mono font-bold text-gold">RX-4821</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400" data-i18n="passGuestLabel">Guest:</span>
+            <span id="confirmGuestName" class="font-semibold text-white">Ahmed</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-gray-400" data-i18n="passRoomPaxLabel">Room / Pax:</span>
+            <span id="confirmRoomPax" class="font-semibold text-white">Room 2410 • 1 Pax</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          <a id="whatsappShareBtn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-obsidian font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span data-i18n="sendWhatsapp">Send via WhatsApp</span>
+          </a>
+          <button onclick="closeBookingModal()" class="py-3 px-5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm transition" data-i18n="doneBtn">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. OFFICIAL POSTER PREVIEW & IMAGE UPLOADER MODAL -->
+  <div id="posterModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-3 sm:p-5">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-lg w-full max-h-[92vh] flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-5 py-3.5 bg-obsidian border-b border-gold/30 flex items-center justify-between">
+        <div class="flex items-center gap-2 text-gold font-display font-bold uppercase tracking-wider">
+          <i class="fa-regular fa-image"></i>
+          <span id="posterModalHeader">SATURDAY — DAILY POSTER</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <label class="cursor-pointer px-3 py-1.5 rounded-lg bg-gold/15 hover:bg-gold/25 border border-gold/50 text-gold text-xs font-bold flex items-center gap-1.5 transition">
+            <i class="fa-solid fa-camera"></i>
+            <span data-i18n="uploadPoster">Upload Photo</span>
+            <input type="file" id="posterFileInput" accept="image/*" class="hidden" onchange="handlePosterUpload(event)" />
+          </label>
+          <button onclick="closePosterModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="p-4 overflow-y-auto flex-1 flex flex-col items-center justify-center bg-obsidian">
+        <!-- Custom Uploaded Image Container -->
+        <div id="customPosterImageWrap" class="hidden w-full text-center space-y-3">
+          <img id="customPosterImg" src="" alt="Official Daily Program Poster" class="w-full h-auto rounded-xl border border-gold/40 shadow-lg mx-auto" />
+          <button id="removeCustomPosterBtn" onclick="removeCustomPoster()" class="hidden text-xs text-red-400 hover:underline" data-i18n="resetPosterBtn">Reset to Default Graphic Poster</button>
+        </div>
+
+        <!-- Authentic Built-in Graphic Poster Replica -->
+        <div id="generatedPosterCard" dir="ltr" class="w-full rounded-xl bg-gradient-to-b from-[#161619] via-[#0B0B0D] to-[#141417] border-2 border-gold/50 p-5 text-white shadow-2xl relative overflow-hidden">
+          <div class="flex items-center justify-between border-b border-gold/30 pb-3 mb-3">
+            <div class="font-display italic font-bold text-base">EXCLUSIVE <span class="text-gold">SPORTS CLUB</span></div>
+            <div class="font-serif text-xs tracking-[0.2em] text-gray-300">RIXOS PREMIUM SEAGATE</div>
+          </div>
+          <div class="flex items-end justify-between mb-4">
+            <div>
+              <div class="font-display italic font-bold text-3xl leading-none">DAILY</div>
+              <div class="font-display italic font-bold text-3xl text-gold leading-none">PROGRAM</div>
+            </div>
+            <div id="posterDayLabel" class="gold-gradient-bg text-obsidian font-display font-bold text-lg px-4 py-1 rounded uppercase">SATURDAY</div>
+          </div>
+          <div id="posterScheduleRows" class="space-y-2">
+            <!-- Populated by JS -->
+          </div>
+          <div class="mt-4 pt-3 border-t border-gold/30 flex items-center justify-between text-[11px] font-bold text-gold tracking-wider">
+            <span>KEEP THE ENERGY UP!</span>
+            <span>MOVE • SWEAT • ACHIEVE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. MY PASS MODAL (Private to this guest's browser only) -->
+  <div id="myBookingsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-3 sm:p-4">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+      <div class="px-5 py-4 bg-obsidian border-b border-gold/30 flex items-center justify-between">
+        <div>
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-ticket text-gold"></i>
+            <h3 class="font-display font-bold text-lg text-white uppercase" data-i18n="myBookings">My Digital Pass</h3>
+          </div>
+          <p class="text-[11px] text-gray-400" data-i18n="myPassPrivacySub">Private to your device — other guests cannot see your pass.</p>
+        </div>
+        <button onclick="closeMyBookingsModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="myBookingsList" class="p-4 max-h-[65vh] overflow-y-auto space-y-3">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. HEAD COACH PASSCODE AUTH MODAL -->
+  <div id="adminAuthModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-sm w-full p-6 text-center shadow-2xl">
+      <div class="w-14 h-14 rounded-full bg-gold/15 border border-gold text-gold flex items-center justify-center text-2xl mx-auto mb-3">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <h3 class="font-display font-bold text-2xl text-white uppercase" data-i18n="coachAuthTitle">Coach Panel Access</h3>
+      <p class="text-xs text-gray-300 mt-1.5 leading-relaxed" data-i18n="coachAuthSub">
+        Enter the Head Coach Passcode to access guest reservations, check-ins, and Excel exports.
+      </p>
+
+      <!-- Incorrect Passcode Alert -->
+      <div id="passcodeErrorBox" class="hidden mt-3 bg-red-500/15 border border-red-500/40 rounded-xl p-2.5 text-xs text-red-300 font-semibold">
+        <i class="fa-solid fa-triangle-exclamation me-1"></i>
+        <span data-i18n="passcodeErrorText">Incorrect passcode. Please try again.</span>
+      </div>
+
+      <form onsubmit="verifyCoachPasscode(event)" class="mt-4 space-y-3">
+        <div class="relative">
+          <input
+            type="password"
+            id="coachPasscodeInput"
+            required
+            data-i18n-placeholder="passcodePlaceholder"
+            placeholder="Enter Passcode"
+            class="w-full bg-obsidian border border-gold/40 focus:border-gold rounded-xl px-4 py-3 text-center text-base font-mono tracking-widest text-white placeholder-gray-500 outline-none"
+          />
+        </div>
+
+        <button type="submit" class="w-full gold-btn py-3 rounded-xl font-display font-bold text-sm uppercase tracking-wider shadow-lg flex items-center justify-center gap-2">
+          <i class="fa-solid fa-unlock"></i>
+          <span data-i18n="unlockCoachBtn">Unlock Coach Panel</span>
+        </button>
+
+        <button type="button" onclick="closeAdminAuth()" class="w-full py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-gray-300" data-i18n="cancelBtn">
+          Cancel
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 5. QR CODE GENERATOR MODAL FOR GYM / POOL DISPLAY -->
+  <div id="qrCodeModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 backdrop-blur-md p-4">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl text-center">
+      <div class="px-5 py-4 bg-obsidian border-b border-gold/30 flex items-center justify-between">
+        <div class="flex items-center gap-2 text-gold font-display font-bold uppercase tracking-wider">
+          <i class="fa-solid fa-qrcode"></i>
+          <span data-i18n="qrModalTitle">GUEST BOOKING QR CODE</span>
+        </div>
+        <button onclick="closeQrModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4">
+        <div id="printableQrCard" dir="ltr" class="bg-obsidian border-2 border-gold rounded-2xl p-5 mx-auto max-w-xs shadow-xl">
+          <div class="font-display italic font-bold text-lg text-white">EXCLUSIVE <span class="text-gold">SPORTS CLUB</span></div>
+          <div class="text-[10px] tracking-[0.22em] text-gray-300 uppercase mb-3">RIXOS PREMIUM SEAGATE</div>
+
+          <div class="bg-white p-3 rounded-xl inline-block">
+            <canvas id="qrCanvas"></canvas>
+          </div>
+
+          <div class="mt-3 font-display font-bold text-base text-gold uppercase tracking-wider">
+            SCAN TO BOOK YOUR CLASS
+          </div>
+          <div class="text-[10px] text-gray-400 mt-0.5">MOVE • SWEAT • ACHIEVE</div>
+        </div>
+
+        <div class="flex items-center gap-2 bg-obsidian border border-white/15 rounded-xl p-2">
+          <input type="text" id="shareableUrlInput" readonly class="flex-1 bg-transparent text-xs text-gray-300 px-2 outline-none font-mono" />
+          <button onclick="copyGuestLink()" class="px-3 py-1.5 rounded-lg bg-gold/20 hover:bg-gold/30 text-gold text-xs font-bold" data-i18n="copyLinkBtn">
+            Copy Link
+          </button>
+        </div>
+
+        <div class="flex gap-2.5">
+          <button onclick="downloadQrPng()" class="flex-1 gold-btn py-3 rounded-xl font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2">
+            <i class="fa-solid fa-download"></i>
+            <span data-i18n="downloadQrBtn">Download QR PNG</span>
+          </button>
+          <button onclick="closeQrModal()" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white" data-i18n="closeBtn">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. WALK-IN GUEST MODAL FOR COACH -->
+  <div id="walkInModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+      <div class="gold-gradient-bg px-5 py-3.5 flex items-center justify-between text-obsidian">
+        <h3 class="font-display font-bold text-lg uppercase" data-i18n="walkInModalTitle">Add Walk-In Guest</h3>
+        <button onclick="closeWalkInModal()" class="w-8 h-8 rounded-full bg-obsidian/15 flex items-center justify-center font-bold">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <form onsubmit="submitWalkInBooking(event)" class="p-5 space-y-3.5">
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-gray-300 mb-1" data-i18n="dayLabel">Day</label>
+            <select id="walkInDaySelect" onchange="populateWalkInClasses()" class="w-full bg-obsidian border border-white/15 rounded-xl px-3 py-2.5 text-xs font-bold text-white outline-none">
+              <option value="SATURDAY">SATURDAY / السبت</option>
+              <option value="SUNDAY">SUNDAY / الأحد</option>
+              <option value="MONDAY">MONDAY / الإثنين</option>
+              <option value="TUESDAY">TUESDAY / الثلاثاء</option>
+              <option value="WEDNESDAY">WEDNESDAY / الأربعاء</option>
+              <option value="THURSDAY">THURSDAY / الخميس</option>
+              <option value="FRIDAY">FRIDAY / الجمعة</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-gray-300 mb-1" data-i18n="classLabel">Class</label>
+            <select id="walkInClassSelect" class="w-full bg-obsidian border border-white/15 rounded-xl px-3 py-2.5 text-xs font-bold text-white outline-none"></select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-gray-300 mb-1" data-i18n="guestNameLabel">Guest Full Name *</label>
+          <input type="text" id="walkInName" required class="w-full bg-obsidian border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-gray-300 mb-1" data-i18n="roomLabel">Room # *</label>
+            <input type="text" id="walkInRoom" required placeholder="e.g. 3205" class="w-full bg-obsidian border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-gray-300 mb-1" data-i18n="guestsCountLabel">Guests</label>
+            <input type="number" id="walkInPax" min="1" max="10" value="1" class="w-full bg-obsidian border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white outline-none" />
+          </div>
+        </div>
+        <button type="submit" class="w-full gold-btn py-3 rounded-xl font-display font-bold text-sm uppercase" data-i18n="saveWalkInBtn">
+          Save & Check-In Walk-In
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST MESSAGE BOX (No alert() used anywhere) -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-obsidian border border-gold text-white px-4 py-3 rounded-xl shadow-2xl text-xs sm:text-sm font-semibold">
+    <i class="fa-solid fa-circle-check text-gold text-base"></i>
+    <span id="toastText">Saved successfully</span>
+  </div>
+
+  <!-- STANDALONE BILINGUAL APP LOGIC -->
+  <script>
+    // =========================================================================
+    // 1. COMPLETE 7-DAY SCHEDULE DATA (Verbatim from all 7 uploaded posters + AR)
+    // =========================================================================
+    const DAYS_ORDER = ['SATURDAY', 'SUNDAY', 'MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY'];
+
+    const DAY_LABELS = {
+      SATURDAY: { en: 'SATURDAY', ar: 'السبت' },
+      SUNDAY: { en: 'SUNDAY', ar: 'الأحد' },
+      MONDAY: { en: 'MONDAY', ar: 'الإثنين' },
+      TUESDAY: { en: 'TUESDAY', ar: 'الثلاثاء' },
+      WEDNESDAY: { en: 'WEDNESDAY', ar: 'الأربعاء' },
+      THURSDAY: { en: 'THURSDAY', ar: 'الخميس' },
+      FRIDAY: { en: 'FRIDAY', ar: 'الجمعة' }
+    };
+
+    const WEEKLY_SCHEDULE = {
+      SATURDAY: [
+        { id: 'SAT-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'SAT-0915', time: '09:15', title: 'TAI CHI', titleAr: 'تاي تشي (Tai Chi)', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'SAT-1000', time: '10:00', title: 'TRX WORKOUT', titleAr: 'تمارين تي آر إكس (TRX)', category: 'STRENGTH', icon: 'fa-dumbbell', defaultCap: 14 },
+        { id: 'SAT-1030', time: '10:30', title: 'TRX CORE', titleAr: 'تقوية الجذع تي آر إكس (TRX Core)', category: 'STRENGTH', icon: 'fa-fire-flame-curved', defaultCap: 14 },
+        { id: 'SAT-1100', time: '11:00', title: 'CAPOEIRA (BRAZILIAN TEAM)', titleAr: 'كابويرا - الفريق البرازيلي', category: 'ENERGY', icon: 'fa-person-running', defaultCap: 20 },
+        { id: 'SAT-1130', time: '11:30', title: 'AQUA CYCLE', titleAr: 'دراجات مائية (Aqua Cycle)', category: 'AQUA', icon: 'fa-person-biking', defaultCap: 15 },
+        { id: 'SAT-1500', time: '15:00', title: 'AQUA FITNESS', titleAr: 'لياقة مائية (Aqua Fitness)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 25 },
+        { id: 'SAT-1600', time: '16:00', title: 'JUMPING FITNESS', titleAr: 'لياقة القفز (Jumping Fitness)', category: 'ENERGY', icon: 'fa-bolt', defaultCap: 16 },
+        { id: 'SAT-1630', time: '16:30', title: 'MIND BODY WORKOUT', titleAr: 'تمرين العقل والجسم', category: 'MIND', icon: 'fa-brain', defaultCap: 18 }
+      ],
+      SUNDAY: [
+        { id: 'SUN-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'SUN-1000', time: '10:00', title: 'CIRCUIT TRAINING', titleAr: 'تدريب دائري (Circuit Training)', category: 'STRENGTH', icon: 'fa-dumbbell', defaultCap: 16 },
+        { id: 'SUN-1030', time: '10:30', title: 'CORE EXPRESS', titleAr: 'تقوية عضلات البطن (Core Express)', category: 'STRENGTH', icon: 'fa-fire', defaultCap: 18 },
+        { id: 'SUN-1100', time: '11:00', title: 'JUMPING FITNESS (KIDS)', titleAr: 'لياقة القفز للأطفال (Kids)', category: 'KIDS', icon: 'fa-child-reaching', defaultCap: 15 },
+        { id: 'SUN-1130', time: '11:30', title: 'AQUA FIT MAT', titleAr: 'تمارين البساط المائي (Aqua Fit Mat)', category: 'AQUA', icon: 'fa-water', defaultCap: 12 },
+        { id: 'SUN-1500', time: '15:00', title: 'AQUA CYCLE', titleAr: 'دراجات مائية (Aqua Cycle)', category: 'AQUA', icon: 'fa-person-biking', defaultCap: 15 },
+        { id: 'SUN-1600', time: '16:00', title: 'KANGOO JUMPS', titleAr: 'كانجو جامبس (Kangoo Jumps)', category: 'ENERGY', icon: 'fa-shoe-prints', defaultCap: 15 },
+        { id: 'SUN-1630', time: '16:30', title: 'FLY YOGA', titleAr: 'يوجا طائرة (Fly Yoga)', category: 'MIND', icon: 'fa-feather', defaultCap: 12 }
+      ],
+      MONDAY: [
+        { id: 'MON-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'MON-0915', time: '09:15', title: 'TAI CHI', titleAr: 'تاي تشي (Tai Chi)', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'MON-1000', time: '10:00', title: 'CROSSFIT', titleAr: 'كروس فت (CrossFit)', category: 'STRENGTH', icon: 'fa-dumbbell', defaultCap: 16 },
+        { id: 'MON-1030', time: '10:30', title: 'CORE EXPRESS', titleAr: 'تقوية عضلات البطن (Core Express)', category: 'STRENGTH', icon: 'fa-fire', defaultCap: 18 },
+        { id: 'MON-1100', time: '11:00', title: 'TABATA (KIDS)', titleAr: 'تاباتا للأطفال (Tabata Kids)', category: 'KIDS', icon: 'fa-child-reaching', defaultCap: 15 },
+        { id: 'MON-1130', time: '11:30', title: 'AQUA FITNESS', titleAr: 'لياقة مائية (Aqua Fitness)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 25 },
+        { id: 'MON-1500', time: '15:00', title: 'AQUA FIT MAT', titleAr: 'تمارين البساط المائي (Aqua Fit Mat)', category: 'AQUA', icon: 'fa-water', defaultCap: 12 },
+        { id: 'MON-1600', time: '16:00', title: 'KANGOO JUMPS', titleAr: 'كانجو جامبس (Kangoo Jumps)', category: 'ENERGY', icon: 'fa-shoe-prints', defaultCap: 15 },
+        { id: 'MON-1630', time: '16:30', title: 'MIND AND BODY WORKOUT', titleAr: 'تمرين العقل والجسم', category: 'MIND', icon: 'fa-brain', defaultCap: 18 }
+      ],
+      TUESDAY: [
+        { id: 'TUE-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'TUE-0915', time: '09:15', title: 'TAI CHI & QI GONG', titleAr: 'تاي تشي وتشي كونغ', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'TUE-1000', time: '10:00', title: 'ZUMBA', titleAr: 'زومبا (Zumba)', category: 'ENERGY', icon: 'fa-music', defaultCap: 25 },
+        { id: 'TUE-1030', time: '10:30', title: 'BOXING WORKOUT (ADULTS)', titleAr: 'ملاكمة للكبار (Boxing Adults)', category: 'ENERGY', icon: 'fa-hand-fist', defaultCap: 16 },
+        { id: 'TUE-1100', time: '11:00', title: 'BOXING WORKOUT (KIDS)', titleAr: 'ملاكمة للأطفال (Boxing Kids)', category: 'KIDS', icon: 'fa-child-reaching', defaultCap: 14 },
+        { id: 'TUE-1130', time: '11:30', title: 'AQUA BOXING', titleAr: 'ملاكمة مائية (Aqua Boxing)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 20 },
+        { id: 'TUE-1445', time: '14:45', title: 'AQUA ZUMBA', titleAr: 'زومبا مائية (Aqua Zumba)', category: 'AQUA', icon: 'fa-water', defaultCap: 25 },
+        { id: 'TUE-1600', time: '16:00', title: 'GROUP CYCLE', titleAr: 'دراجات جماعية (Group Cycle)', category: 'ENERGY', icon: 'fa-bicycle', defaultCap: 16 },
+        { id: 'TUE-1630', time: '16:30', title: 'FLY YOGA', titleAr: 'يوجا طائرة (Fly Yoga)', category: 'MIND', icon: 'fa-feather', defaultCap: 12 }
+      ],
+      WEDNESDAY: [
+        { id: 'WED-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'WED-0915', time: '09:15', title: 'TAI CHI & QI GONG', titleAr: 'تاي تشي وتشي كونغ', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'WED-1000', time: '10:00', title: 'TRX WORKOUT', titleAr: 'تمارين تي آر إكس (TRX)', category: 'STRENGTH', icon: 'fa-dumbbell', defaultCap: 14 },
+        { id: 'WED-1030', time: '10:30', title: 'TRX CORE', titleAr: 'تقوية الجذع تي آر إكس (TRX Core)', category: 'STRENGTH', icon: 'fa-fire-flame-curved', defaultCap: 14 },
+        { id: 'WED-1100', time: '11:00', title: 'JUMPING FITNESS (KIDS)', titleAr: 'لياقة القفز للأطفال (Kids)', category: 'KIDS', icon: 'fa-child-reaching', defaultCap: 15 },
+        { id: 'WED-1130', time: '11:30', title: 'AQUA CYCLE', titleAr: 'دراجات مائية (Aqua Cycle)', category: 'AQUA', icon: 'fa-person-biking', defaultCap: 15 },
+        { id: 'WED-1500', time: '15:00', title: 'AQUA FITNESS', titleAr: 'لياقة مائية (Aqua Fitness)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 25 },
+        { id: 'WED-1600', time: '16:00', title: 'JUMPING FITNESS', titleAr: 'لياقة القفز (Jumping Fitness)', category: 'ENERGY', icon: 'fa-bolt', defaultCap: 16 },
+        { id: 'WED-1630', time: '16:30', title: 'MIND BODY WORKOUT', titleAr: 'تمرين العقل والجسم', category: 'MIND', icon: 'fa-brain', defaultCap: 18 }
+      ],
+      THURSDAY: [
+        { id: 'THU-0730', time: '07:30', title: 'YOGA', titleAr: 'يوجا (Yoga)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'THU-0915', time: '09:15', title: 'TAI CHI', titleAr: 'تاي تشي (Tai Chi)', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'THU-1000', time: '10:00', title: 'TABATA', titleAr: 'تاباتا (Tabata)', category: 'STRENGTH', icon: 'fa-stopwatch', defaultCap: 18 },
+        { id: 'THU-1030', time: '10:30', title: 'CORE EXPRESS', titleAr: 'تقوية عضلات البطن (Core Express)', category: 'STRENGTH', icon: 'fa-fire', defaultCap: 18 },
+        { id: 'THU-1100', time: '11:00', title: 'BOXING WORKSHOP (TEENS)', titleAr: 'ورشة ملاكمة للشباب (Teens)', category: 'KIDS', icon: 'fa-hand-fist', defaultCap: 14 },
+        { id: 'THU-1130', time: '11:30', title: 'AQUA FITNESS', titleAr: 'لياقة مائية (Aqua Fitness)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 25 },
+        { id: 'THU-1500', time: '15:00', title: 'AQUA FIT MAT', titleAr: 'تمارين البساط المائي (Aqua Fit Mat)', category: 'AQUA', icon: 'fa-water', defaultCap: 12 },
+        { id: 'THU-1600', time: '16:00', title: 'GROUP CYCLE', titleAr: 'دراجات جماعية (Group Cycle)', category: 'ENERGY', icon: 'fa-bicycle', defaultCap: 16 },
+        { id: 'THU-1630', time: '16:30', title: 'FLY YOGA', titleAr: 'يوجا طائرة (Fly Yoga)', category: 'MIND', icon: 'fa-feather', defaultCap: 12 }
+      ],
+      FRIDAY: [
+        { id: 'FRI-0730', time: '07:30', title: 'PILATES', titleAr: 'بيلاتس (Pilates)', category: 'MIND', icon: 'fa-spa', defaultCap: 18 },
+        { id: 'FRI-0915', time: '09:15', title: 'TAI CHI & QI GONG', titleAr: 'تاي تشي وتشي كونغ', category: 'MIND', icon: 'fa-yin-yang', defaultCap: 18 },
+        { id: 'FRI-1000', time: '10:00', title: 'ZUMBA', titleAr: 'زومبا (Zumba)', category: 'ENERGY', icon: 'fa-music', defaultCap: 25 },
+        { id: 'FRI-1030', time: '10:30', title: 'BOXING WORKOUT (ADULTS)', titleAr: 'ملاكمة للكبار (Boxing Adults)', category: 'ENERGY', icon: 'fa-hand-fist', defaultCap: 16 },
+        { id: 'FRI-1100', time: '11:00', title: 'BOXING WORKOUT (KIDS)', titleAr: 'ملاكمة للأطفال (Boxing Kids)', category: 'KIDS', icon: 'fa-child-reaching', defaultCap: 14 },
+        { id: 'FRI-1130', time: '11:30', title: 'AQUA ZUMBA', titleAr: 'زومبا مائية (Aqua Zumba)', category: 'AQUA', icon: 'fa-water', defaultCap: 25 },
+        { id: 'FRI-1445', time: '14:45', title: 'AQUA BOXING', titleAr: 'ملاكمة مائية (Aqua Boxing)', category: 'AQUA', icon: 'fa-person-swimming', defaultCap: 20 },
+        { id: 'FRI-1600', time: '16:00', title: 'KANGOO JUMPS', titleAr: 'كانجو جامبس (Kangoo Jumps)', category: 'ENERGY', icon: 'fa-shoe-prints', defaultCap: 15 },
+        { id: 'FRI-1630', time: '16:30', title: 'STRETCHING', titleAr: 'تمارين إطالة (Stretching)', category: 'MIND', icon: 'fa-person-walking', defaultCap: 20 }
+      ]
+    };
+
+    const CATEGORY_NAMES = {
+      AQUA: { en: 'Aqua', ar: 'تمارين مائية' },
+      STRENGTH: { en: 'Strength', ar: 'قوة وتحمل' },
+      ENERGY: { en: 'Cardio & Combat', ar: 'كارديو ولياقة' },
+      MIND: { en: 'Mind & Body', ar: 'يوجا واسترخاء' },
+      KIDS: { en: 'Kids & Teens', ar: 'أطفال وشباب' }
+    };
+
+    const I18N = {
+      en: {
+        resortTag: 'RIXOS PREMIUM SEAGATE • EXCLUSIVE FITNESS',
+        heroDaily: 'DAILY',
+        heroProgram: 'PROGRAM',
+        heroMotto: 'MOVE • SWEAT • ACHIEVE',
+        viewPosterBtn: 'View Daily Poster',
+        selectDay: 'SELECT DAY OF THE WEEK',
+        catAll: 'All Classes',
+        catAqua: 'Aqua',
+        catStrength: 'Strength',
+        catEnergy: 'Cardio & Combat',
+        catMind: 'Mind & Body',
+        catKids: 'Kids & Teens',
+        vibeBanner: 'FEEL THE VIBE — KEEP THE ENERGY UP!',
+        privacyNote: 'Your reservation details remain strictly private to resort coaches.',
+        myBookings: 'My Pass',
+        coachPanel: 'Coach Panel',
+        bookNow: 'BOOK NOW',
+        fullLabel: 'FULL',
+        spotsLeft: 'Spots Left',
+        reserveSpot: 'RESERVE YOUR SPOT',
+        guestNameLabel: 'Guest Full Name',
+        guestNamePlaceholder: 'e.g. Ahmed Hassan',
+        roomLabel: 'Room Number',
+        roomPlaceholder: 'e.g. 2410',
+        guestsCountLabel: 'Guests',
+        phoneLabel: 'Phone / WhatsApp or Notes (Optional)',
+        phonePlaceholder: '+20 100 000 0000 / Special notes',
+        confirmBookingBtn: 'CONFIRM BOOKING',
+        bookingConfirmed: 'BOOKING CONFIRMED!',
+        presentPassNote: 'Please present this digital pass to the Exclusive Sports Club coach 5 minutes before class.',
+        passClassLabel: 'Class:',
+        passDayTimeLabel: 'Day & Time:',
+        passIdLabel: 'Booking Pass ID:',
+        passGuestLabel: 'Guest:',
+        passRoomPaxLabel: 'Room / Pax:',
+        sendWhatsapp: 'Send via WhatsApp',
+        doneBtn: 'Done',
+        uploadPoster: 'Upload Photo',
+        resetPosterBtn: 'Reset to Default Graphic Poster',
+        todayLabel: 'Today',
+        myPassPrivacySub: 'Private to your device — other guests cannot see your pass.',
+        coachAuthTitle: 'Coach Panel Access',
+        coachAuthSub: 'Enter the Head Coach Passcode to access guest reservations, check-ins, and Excel exports.',
+        passcodeErrorText: 'Incorrect passcode. Please try again.',
+        passcodePlaceholder: 'Enter Passcode',
+        unlockCoachBtn: 'Unlock Coach Panel',
+        cancelBtn: 'Cancel',
+        verifiedCoachBadge: 'VERIFIED HEAD COACH ACCESS',
+        coachDashboardTitle: 'COACH DASHBOARD — EXCLUSIVE SPORTS CLUB',
+        guestQrBtn: 'Guest QR Code',
+        exportCsvBtn: 'Export Excel (CSV)',
+        dayPostersBtn: 'Day Posters',
+        guestViewBtn: 'Guest View',
+        kpiReservations: 'Total Reservations',
+        kpiGuests: 'Total Guests (Pax)',
+        kpiCheckedIn: 'Checked-In',
+        kpiTopDay: 'Most Active Day',
+        tabBookings: 'Guest Bookings',
+        tabCapacities: 'Class Capacities',
+        tabSecurity: 'Passcode & Security',
+        allDaysOption: 'All Days of Week',
+        searchPlaceholder: 'Search Guest Name, Room #, or Pass ID...',
+        addWalkInBtn: '+ Add Walk-In',
+        colRefId: 'Pass ID',
+        colDayTime: 'Day & Time',
+        colClass: 'Class',
+        colGuestName: 'Guest Name',
+        colRoom: 'Room #',
+        colPax: 'Pax',
+        colNotes: 'Notes / Phone',
+        colCheckIn: 'Check-In',
+        colAction: 'Action',
+        capHeading: 'Max Spots Per Class',
+        capSub: 'Adjust maximum capacity for any class on the selected day.',
+        secHeading: 'Head Coach Passcode Security',
+        secSub: 'Only staff with the Head Coach Passcode can unlock this dashboard, view guest names/room numbers, or export Excel reports. Guests never see any personal details.',
+        newPassLabel: 'New Head Coach Passcode',
+        updatePassBtn: 'Update Passcode',
+        activePassLabel: 'Current active passcode:',
+        sloganActive: 'STAY ACTIVE',
+        sloganStrong: 'STAY STRONG',
+        sloganYou: 'STAY YOU',
+        qrModalTitle: 'GUEST BOOKING QR CODE',
+        copyLinkBtn: 'Copy Link',
+        downloadQrBtn: 'Download QR PNG',
+        closeBtn: 'Close',
+        walkInModalTitle: 'Add Walk-In Guest',
+        dayLabel: 'Day',
+        classLabel: 'Class',
+        saveWalkInBtn: 'Save & Check-In Walk-In'
+      },
+      ar: {
+        resortTag: 'ريكسوس بريميوم سيجيت • النادي الرياضي الحصري',
+        heroDaily: 'البرنامج',
+        heroProgram: 'اليومي',
+        heroMotto: 'تحرّك • تعرّق • حقق هدفك',
+        viewPosterBtn: 'عرض بوستر اليوم',
+        selectDay: 'اختر يوم الأسبوع',
+        catAll: 'كل الحصص',
+        catAqua: 'تمارين مائية',
+        catStrength: 'قوة وتحمل',
+        catEnergy: 'كارديو ولياقة',
+        catMind: 'يوجا واسترخاء',
+        catKids: 'أطفال وشباب',
+        vibeBanner: 'عيش الحماس — حافظ على طاقتك عالية!',
+        privacyNote: 'بيانات حجزك سرية تماماً ولا يطلع عليها سوى مدربي النادي.',
+        myBookings: 'تذكرتي',
+        coachPanel: 'لوحة المدرب',
+        bookNow: 'احجز الآن',
+        fullLabel: 'مكتمل',
+        spotsLeft: 'أماكن متاحة',
+        reserveSpot: 'احجز مكانك الآن',
+        guestNameLabel: 'اسم الضيف بالكامل',
+        guestNamePlaceholder: 'مثال: أحمد حسن',
+        roomLabel: 'رقم الغرفة',
+        roomPlaceholder: 'مثال: 2410',
+        guestsCountLabel: 'عدد الأفراد',
+        phoneLabel: 'رقم الهاتف / واتساب أو ملاحظات (اختياري)',
+        phonePlaceholder: '+20 100 000 0000 / ملاحظات إضافية',
+        confirmBookingBtn: 'تأكيد الحجز',
+        bookingConfirmed: 'تم تأكيد حجزك بنجاح!',
+        presentPassNote: 'يرجى إبراز هذه التذكرة الرقمية لمدرب النادي الرياضي قبل موعد الحصة بـ 5 دقائق.',
+        passClassLabel: 'الحصة:',
+        passDayTimeLabel: 'اليوم والوقت:',
+        passIdLabel: 'رقم التذكرة:',
+        passGuestLabel: 'الضيف:',
+        passRoomPaxLabel: 'الغرفة / العدد:',
+        sendWhatsapp: 'إرسال عبر واتساب',
+        doneBtn: 'تم',
+        uploadPoster: 'رفع صورة البوستر',
+        resetPosterBtn: 'العودة للبوستر الافتراضي',
+        todayLabel: 'اليوم',
+        myPassPrivacySub: 'خاصة بجهازك فقط — لا يمكن لأي نزيل آخر رؤية تذكرتك.',
+        coachAuthTitle: 'دخول لوحة المدرب',
+        coachAuthSub: 'أدخل الرقم السري للمدرب للوصول إلى حجوزات النزلاء وتسجيل الحضور وتصدير ملفات الإكسل.',
+        passcodeErrorText: 'الرقم السري غير صحيح. يرجى المحاولة مرة أخرى.',
+        passcodePlaceholder: 'أدخل الرقم السري',
+        unlockCoachBtn: 'فتح لوحة المدرب',
+        cancelBtn: 'إلغاء',
+        verifiedCoachBadge: 'دخول معتمد — رئيس المدربين',
+        coachDashboardTitle: 'لوحة تحكم المدرب — النادي الرياضي الحصري',
+        guestQrBtn: 'رمز QR للنزلاء',
+        exportCsvBtn: 'تصدير إكسل (CSV)',
+        dayPostersBtn: 'بوسترات الأيام',
+        guestViewBtn: 'واجهة النزيل',
+        kpiReservations: 'إجمالي الحجوزات',
+        kpiGuests: 'إجمالي المشاركين',
+        kpiCheckedIn: 'تم تسجيل حضورهم',
+        kpiTopDay: 'أكثر الأيام نشاطاً',
+        tabBookings: 'حجوزات النزلاء',
+        tabCapacities: 'سعة الحصص',
+        tabSecurity: 'الرقم السري والأمان',
+        allDaysOption: 'جميع أيام الأسبوع',
+        searchPlaceholder: 'ابحث باسم النزيل، رقم الغرفة، أو رقم التذكرة...',
+        addWalkInBtn: '+ إضافة حضور مباشر',
+        colRefId: 'رقم التذكرة',
+        colDayTime: 'اليوم والوقت',
+        colClass: 'الحصة',
+        colGuestName: 'اسم النزيل',
+        colRoom: 'رقم الغرفة',
+        colPax: 'العدد',
+        colNotes: 'الهاتف / ملاحظات',
+        colCheckIn: 'الحضور',
+        colAction: 'إجراء',
+        capHeading: 'الحد الأقصى للمشاركين في كل حصة',
+        capSub: 'عدّل السعة القصوى لأي حصة في اليوم المختار.',
+        secHeading: 'تأمين الرقم السري للمدرب',
+        secSub: 'فقط المدرب الذي يملك الرقم السري يمكنه فتح هذه اللوحة، رؤية أسماء النزلاء وأرقام غرفهم، أو تصدير تقارير الإكسل.',
+        newPassLabel: 'الرقم السري الجديد للمدرب',
+        updatePassBtn: 'تحديث الرقم السري',
+        activePassLabel: 'الرقم السري الحالي:',
+        sloganActive: 'حافظ على نشاطك',
+        sloganStrong: 'ابقَ قوياً',
+        sloganYou: 'كن أنت',
+        qrModalTitle: 'رمز QR لحجز النزلاء',
+        copyLinkBtn: 'نسخ الرابط',
+        downloadQrBtn: 'تحميل صورة QR',
+        closeBtn: 'إغلاق',
+        walkInModalTitle: 'إضافة نزيل (حضور مباشر)',
+        dayLabel: 'اليوم',
+        classLabel: 'الحصة',
+        saveWalkInBtn: 'حفظ وتسجيل الحضور'
+      }
+    };
+
+    // =========================================================================
+    // 2. STANDALONE PERSISTENT STORAGE & HEAD COACH PASSCODE SECURITY
+    // =========================================================================
+    const STORAGE_KEYS = {
+      BOOKINGS: 'rixos_exclusive_bookings_v4',
+      CAPACITIES: 'rixos_exclusive_capacities_v4',
+      POSTERS: 'rixos_exclusive_posters_v4',
+      PASSCODE: 'rixos_exclusive_coach_passcode_v4',
+      MY_PASSES: 'rixos_my_private_passes_v4',
+      LANG: 'rixos_preferred_lang_v4'
+    };
+
+    const DEFAULT_COACH_PASSCODE = 'RIXOS2026';
+
+    let allBookings = loadJsonStorage(STORAGE_KEYS.BOOKINGS, []);
+    let customCapacities = loadJsonStorage(STORAGE_KEYS.CAPACITIES, {});
+    let customPosters = loadJsonStorage(STORAGE_KEYS.POSTERS, {});
+    let myLocalPasses = loadJsonStorage(STORAGE_KEYS.MY_PASSES, []);
+    let coachPasscode = localStorage.getItem(STORAGE_KEYS.PASSCODE) || DEFAULT_COACH_PASSCODE;
+
+    let isCoachAuthorized = false;
+    let currentLang = localStorage.getItem(STORAGE_KEYS.LANG) || 'ar';
+    let selectedDay = getTodayDayName();
+    let selectedCategory = 'ALL';
+    let activeBookingClass = null;
+
+    function loadJsonStorage(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function saveJsonStorage(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        console.warn('Storage save notice:', e);
+      }
+    }
+
+    function saveAllBookings() {
+      saveJsonStorage(STORAGE_KEYS.BOOKINGS, allBookings);
+    }
+
+    function saveLocalPasses() {
+      saveJsonStorage(STORAGE_KEYS.MY_PASSES, myLocalPasses);
+      updateMyBookingsBadge();
+    }
+
+    function getTodayDayName() {
+      const map = ['SUNDAY', 'MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY', 'SATURDAY'];
+      return map[new Date().getDay()] || 'SATURDAY';
+    }
+
+    function getDayDisplay(dayKey) {
+      const item = DAY_LABELS[dayKey];
+      if (!item) return dayKey;
+      return currentLang === 'ar' ? `${item.ar} (${item.en})` : item.en;
+    }
+
+    function getClassDisplayTitle(cls) {
+      return currentLang === 'ar' && cls.titleAr ? cls.titleAr : cls.title;
+    }
+
+    function getClassCapacity(classObj) {
+      return customCapacities[classObj.id] !== undefined
+        ? Number(customCapacities[classObj.id])
+        : classObj.defaultCap;
+    }
+
+    function getBookedCount(classId) {
+      return allBookings
+        .filter(b => b.classId === classId)
+        .reduce((sum, b) => sum + Number(b.pax || 1), 0);
+    }
+
+    // =========================================================================
+    // 3. HEAD COACH PASSCODE AUTHENTICATION (100% STATIC HOST READY)
+    // =========================================================================
+    window.openAdminAuth = function() {
+      if (isCoachAuthorized) {
+        showAdminDashboardUI();
+        return;
+      }
+
+      document.getElementById('passcodeErrorBox').classList.add('hidden');
+      document.getElementById('coachPasscodeInput').value = '';
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      setTimeout(() => document.getElementById('coachPasscodeInput').focus(), 100);
+    };
+
+    window.closeAdminAuth = function() {
+      const modal = document.getElementById('adminAuthModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.verifyCoachPasscode = function(e) {
+      e.preventDefault();
+      const entered = document.getElementById('coachPasscodeInput').value.trim();
+      if (entered.toUpperCase() === coachPasscode.toUpperCase()) {
+        isCoachAuthorized = true;
+        closeAdminAuth();
+        showAdminDashboardUI();
+        showToast(currentLang === 'ar' ? 'تم فتح لوحة المدرب بنجاح!' : 'Coach Panel Unlocked!');
+      } else {
+        document.getElementById('passcodeErrorBox').classList.remove('hidden');
+      }
+    };
+
+    function showAdminDashboardUI() {
+      if (!isCoachAuthorized) return;
+      document.getElementById('currentPasscodeDisplay').textContent = coachPasscode;
+      document.getElementById('guestView').classList.add('hidden');
+      document.getElementById('adminView').classList.remove('hidden');
+      renderAdminDashboard();
+    }
+
+    window.exitAdminView = function() {
+      document.getElementById('adminView').classList.add('hidden');
+      document.getElementById('guestView').classList.remove('hidden');
+      renderSchedule();
+    };
+
+    window.resetToBookingView = function() {
+      exitAdminView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    window.signOutCoach = function() {
+      isCoachAuthorized = false;
+      closeAdminAuth();
+      exitAdminView();
+      showToast(currentLang === 'ar' ? 'تم قفل لوحة المدرب.' : 'Coach Panel Locked.');
+    };
+
+    window.updateCoachPasscode = function(e) {
+      e.preventDefault();
+      if (!isCoachAuthorized) return;
+      const newCode = document.getElementById('newPasscodeInput').value.trim();
+      if (newCode.length < 4) return;
+      coachPasscode = newCode;
+      localStorage.setItem(STORAGE_KEYS.PASSCODE, coachPasscode);
+      document.getElementById('currentPasscodeDisplay').textContent = coachPasscode;
+      document.getElementById('newPasscodeInput').value = '';
+      showToast(currentLang === 'ar' ? 'تم تحديث الرقم السري بنجاح!' : 'Head Coach Passcode updated!');
+    };
+
+    // =========================================================================
+    // 4. RENDERING GUEST VIEW (STRICT PRIVACY + AR/EN SUPPORT)
+    // =========================================================================
+    function renderDayTabs() {
+      const container = document.getElementById('dayTabsContainer');
+      const todayName = getTodayDayName();
+      document.getElementById('todayIndicator').textContent = `${I18N[currentLang].todayLabel}: ${DAY_LABELS[todayName][currentLang]}`;
+
+      container.innerHTML = DAYS_ORDER.map(day => {
+        const isActive = day === selectedDay;
+        const isToday = day === todayName;
+        const dayLabel = DAY_LABELS[day][currentLang];
+        return `
+          <button
+            onclick="selectDay('${day}')"
+            class="relative shrink-0 px-4 sm:px-5 py-2.5 rounded-xl font-display font-bold text-sm sm:text-base tracking-wider transition flex items-center gap-2 ${
+              isActive
+                ? 'gold-gradient-bg text-obsidian shadow-lg scale-[1.02]'
+                : 'bg-charcoal text-gray-300 hover:text-white border border-white/10 hover:border-gold/40'
+            }"
+          >
+            <span>${dayLabel}</span>
+            ${isToday ? `<span class="text-[10px] px-1.5 py-0.5 rounded font-sans font-extrabold uppercase ${isActive ? 'bg-obsidian text-gold' : 'bg-gold/20 text-gold'}">${I18N[currentLang].todayLabel}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderSchedule() {
+      document.getElementById('activeDayTitle').textContent = getDayDisplay(selectedDay);
+      const allClasses = WEEKLY_SCHEDULE[selectedDay] || [];
+      const filtered = selectedCategory === 'ALL'
+        ? allClasses
+        : allClasses.filter(c => c.category === selectedCategory);
+
+      document.getElementById('classCountPill').textContent = `${filtered.length} ${currentLang === 'ar' ? 'حصص' : 'Classes'}`;
+
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        const active = btn.dataset.cat === selectedCategory;
+        btn.className = `cat-pill shrink-0 px-3.5 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition ${
+          active
+            ? 'bg-gold text-obsidian shadow'
+            : 'bg-obsidian text-gray-300 border border-white/10 hover:border-gold/50'
+        }`;
+      });
+
+      const timeline = document.getElementById('scheduleTimeline');
+      if (filtered.length === 0) {
+        timeline.innerHTML = `<div class="text-center py-10 text-gray-400 text-sm">${currentLang === 'ar' ? 'لا توجد حصص مطابقة لهذا التصنيف في هذا اليوم.' : `No classes match this filter on ${selectedDay}.`}</div>`;
+        return;
+      }
+
+      timeline.innerHTML = filtered.map(cls => {
+        const maxCap = getClassCapacity(cls);
+        const booked = getBookedCount(cls.id);
+        const remaining = Math.max(0, maxCap - booked);
+        const isFull = remaining === 0;
+        const lowSpots = remaining > 0 && remaining <= 3;
+        const catLabel = CATEGORY_NAMES[cls.category]?.[currentLang] || cls.category;
+        const classTitle = getClassDisplayTitle(cls);
+
+        const spotsText = isFull
+          ? I18N[currentLang].fullLabel
+          : (currentLang === 'ar'
+              ? `متبقي ${remaining} من ${maxCap} أماكن`
+              : `${remaining}/${maxCap} ${I18N[currentLang].spotsLeft}`);
+
+        return `
+          <div class="relative flex items-center gap-3 sm:gap-4 group">
+            <div class="relative z-10 w-6 h-6 rounded-full bg-obsidian border-2 border-gold flex items-center justify-center shrink-0 shadow">
+              <div class="w-2.5 h-2.5 rounded-full bg-gold group-hover:scale-125 transition"></div>
+            </div>
+
+            <div class="flex-1 bg-cardDark hover:bg-[#202020] border border-gold/25 group-hover:border-gold/70 rounded-xl overflow-hidden flex flex-col sm:flex-row sm:items-center justify-between transition shadow-md">
+              <div class="flex items-center">
+                <div dir="ltr" class="gold-gradient-bg slant-time text-obsidian font-display font-bold text-lg sm:text-2xl px-4 sm:px-6 py-3.5 sm:py-4 min-w-[92px] sm:min-w-[114px] text-center shrink-0">
+                  ${cls.time}
+                </div>
+
+                <div class="px-3 sm:px-5 py-3 flex items-center gap-3 sm:gap-4">
+                  <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-obsidian border border-gold/30 text-gold flex items-center justify-center text-base sm:text-lg shrink-0">
+                    <i class="fa-solid ${cls.icon}"></i>
+                  </div>
+                  <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                      <h3 class="font-display italic font-bold text-base sm:text-xl tracking-wide text-white uppercase leading-snug">
+                        ${classTitle}
+                      </h3>
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-gold/15 text-gold border border-gold/30">
+                        ${catLabel}
+                      </span>
+                    </div>
+                    <div class="flex items-center gap-2 mt-1 text-xs">
+                      <span class="font-semibold ${isFull ? 'text-red-400' : lowSpots ? 'text-amber-400' : 'text-gray-400'}">
+                        <i class="fa-solid fa-users text-gold/80 me-1"></i>
+                        ${spotsText}
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="px-4 pb-3 sm:py-3 sm:pe-5 flex items-center justify-end">
+                <button
+                  onclick="openBookingModal('${selectedDay}', '${cls.id}')"
+                  ${isFull ? 'disabled' : ''}
+                  class="w-full sm:w-auto gold-btn px-5 py-2.5 rounded-lg font-display font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2"
+                >
+                  <span>${isFull ? I18N[currentLang].fullLabel : I18N[currentLang].bookNow}</span>
+                  ${!isFull ? `<i class="fa-solid ${currentLang === 'ar' ? 'fa-arrow-left' : 'fa-arrow-right'} text-xs"></i>` : ''}
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.selectDay = function(day) {
+      selectedDay = day;
+      renderDayTabs();
+      renderSchedule();
+    };
+
+    window.setCategoryFilter = function(cat) {
+      selectedCategory = cat;
+      renderSchedule();
+    };
+
+    // =========================================================================
+    // 5. GUEST BOOKING SUBMISSION
+    // =========================================================================
+    window.openBookingModal = function(day, classId) {
+      const cls = (WEEKLY_SCHEDULE[day] || []).find(c => c.id === classId);
+      if (!cls) return;
+
+      const maxCap = getClassCapacity(cls);
+      const remaining = Math.max(0, maxCap - getBookedCount(cls.id));
+      if (remaining <= 0) return;
+
+      activeBookingClass = { ...cls, day };
+
+      document.getElementById('modalClassTitle').textContent = getClassDisplayTitle(cls);
+      document.getElementById('modalClassDay').textContent = DAY_LABELS[day][currentLang];
+      document.getElementById('modalClassTime').textContent = cls.time;
+      document.getElementById('modalSpotsLeft').textContent = remaining;
+
+      const paxSelect = document.getElementById('paxSelect');
+      paxSelect.innerHTML = [1, 2, 3, 4]
+        .filter(n => n <= remaining)
+        .map(n => {
+          const label = currentLang === 'ar'
+            ? (n === 1 ? '1 فرد' : `${n} أفراد`)
+            : `${n} ${n === 1 ? 'Person' : 'People'}`;
+          return `<option value="${n}">${label}</option>`;
+        })
+        .join('');
+
+      document.getElementById('bookingForm').classList.remove('hidden');
+      document.getElementById('bookingSuccessView').classList.add('hidden');
+
+      const modal = document.getElementById('bookingModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeBookingModal = function() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.getElementById('bookingForm').reset();
+    };
+
+    window.submitBooking = function(e) {
+      e.preventDefault();
+      if (!activeBookingClass) return;
+
+      const guestName = document.getElementById('guestNameInput').value.trim();
+      const roomNumber = document.getElementById('roomNumberInput').value.trim();
+      const pax = Number(document.getElementById('paxSelect').value || 1);
+      const phone = document.getElementById('phoneInput').value.trim();
+
+      if (!guestName || !roomNumber) return;
+
+      const maxCap = getClassCapacity(activeBookingClass);
+      const remaining = Math.max(0, maxCap - getBookedCount(activeBookingClass.id));
+      if (pax > remaining) {
+        showToast(currentLang === 'ar' ? 'عذراً، لا توجد أماكن كافية متبقية.' : 'Not enough spots remaining for this class.');
+        return;
+      }
+
+      const randomNum = Math.floor(1000 + Math.random() * 8999);
+      const refId = `RX-${randomNum}`;
+
+      const newBooking = {
+        refId,
+        day: activeBookingClass.day,
+        time: activeBookingClass.time,
+        classId: activeBookingClass.id,
+        classTitle: activeBookingClass.title,
+        classTitleAr: activeBookingClass.titleAr,
+        guestName,
+        roomNumber,
+        pax,
+        phone,
+        checkedIn: false,
+        createdAt: new Date().toISOString()
+      };
+
+      allBookings.unshift(newBooking);
+      saveAllBookings();
+
+      myLocalPasses.unshift(newBooking);
+      saveLocalPasses();
+
+      renderSchedule();
+
+      // Populate Digital Boarding Pass receipt
+      const displayTitle = getClassDisplayTitle(activeBookingClass);
+      const displayDay = DAY_LABELS[newBooking.day][currentLang];
+
+      document.getElementById('confirmClassTitle').textContent = displayTitle;
+      document.getElementById('confirmDateTime').textContent = `${displayDay} • ${newBooking.time}`;
+      document.getElementById('confirmRefId').textContent = newBooking.refId;
+      document.getElementById('confirmGuestName').textContent = newBooking.guestName;
+      document.getElementById('confirmRoomPax').textContent = currentLang === 'ar'
+        ? `غرفة ${newBooking.roomNumber} • ${newBooking.pax} أفراد`
+        : `Room ${newBooking.roomNumber} • ${newBooking.pax} Pax`;
+
+      const waText = encodeURIComponent(
+        currentLang === 'ar'
+          ? `EXCLUSIVE SPORTS CLUB | RIXOS PREMIUM SEAGATE\nتأكيد حجز حصة رياضية:\n• رقم التذكرة: ${newBooking.refId}\n• الحصة: ${displayTitle}\n• اليوم والوقت: ${displayDay} الساعة ${newBooking.time}\n• الضيف: ${newBooking.guestName} (غرفة ${newBooking.roomNumber}) • العدد: ${newBooking.pax}`
+          : `EXCLUSIVE SPORTS CLUB | RIXOS PREMIUM SEAGATE\nFitness Class Booking Confirmed!\n• Pass ID: ${newBooking.refId}\n• Class: ${newBooking.classTitle}\n• Day & Time: ${newBooking.day} at ${newBooking.time}\n• Guest: ${newBooking.guestName} (Room ${newBooking.roomNumber}) • ${newBooking.pax} Pax`
+      );
+      document.getElementById('whatsappShareBtn').href = `https://wa.me/?text=${waText}`;
+
+      document.getElementById('bookingForm').classList.add('hidden');
+      document.getElementById('bookingSuccessView').classList.remove('hidden');
+    };
+
+    // =========================================================================
+    // 6. MY PRIVATE DIGITAL PASS (DEVICE-ONLY PRIVACY)
+    // =========================================================================
+    function updateMyBookingsBadge() {
+      const badge = document.getElementById('myBookingsBadge');
+      if (myLocalPasses.length > 0) {
+        badge.textContent = myLocalPasses.length;
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+    }
+
+    window.openMyBookingsModal = function() {
+      const list = document.getElementById('myBookingsList');
+      const liveIds = new Set(allBookings.map(b => b.refId));
+      const activePasses = myLocalPasses.filter(p => liveIds.has(p.refId));
+
+      if (activePasses.length === 0) {
+        list.innerHTML = `
+          <div class="text-center py-8 text-gray-400 text-sm">
+            <i class="fa-regular fa-calendar-xmark text-3xl text-gold/50 mb-2 block"></i>
+            ${currentLang === 'ar' ? 'لا توجد حجوزات نشطة على هذا الجهاز حالياً.' : 'No active reservations on this device yet.'}
+          </div>
+        `;
+      } else {
+        list.innerHTML = activePasses.map(b => {
+          const title = currentLang === 'ar' && b.classTitleAr ? b.classTitleAr : b.classTitle;
+          const dayLabel = DAY_LABELS[b.day]?.[currentLang] || b.day;
+          return `
+            <div class="bg-obsidian border border-gold/30 rounded-xl p-3.5 flex items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2 text-[11px] font-bold text-gold">
+                  <span>${dayLabel} • ${b.time}</span>
+                  <span class="font-mono text-gray-400">#${b.refId}</span>
+                </div>
+                <div class="font-display font-bold text-base text-white mt-0.5">${title}</div>
+                <div class="text-xs text-gray-400 mt-0.5">${b.guestName} • ${currentLang === 'ar' ? `غرفة ${b.roomNumber} (${b.pax} أفراد)` : `Room ${b.roomNumber} (${b.pax} Pax)`}</div>
+              </div>
+              <button onclick="cancelMyOwnPass('${b.refId}')" class="px-2.5 py-1.5 rounded-lg bg-red-500/15 hover:bg-red-500/30 text-red-400 text-xs font-bold transition">
+                ${currentLang === 'ar' ? 'إلغاء' : 'Cancel'}
+              </button>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const modal = document.getElementById('myBookingsModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeMyBookingsModal = function() {
+      const modal = document.getElementById('myBookingsModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.cancelMyOwnPass = function(refId) {
+      allBookings = allBookings.filter(b => b.refId !== refId);
+      saveAllBookings();
+      myLocalPasses = myLocalPasses.filter(b => b.refId !== refId);
+      saveLocalPasses();
+      renderSchedule();
+      openMyBookingsModal();
+      showToast(currentLang === 'ar' ? 'تم إلغاء حجزك.' : 'Your reservation was cancelled.');
+    };
+
+    // =========================================================================
+    // 7. OFFICIAL POSTER PREVIEW & ADMIN IMAGE UPLOAD
+    // =========================================================================
+    window.openPosterModal = function(fromAdmin = false) {
+      const targetDay = fromAdmin ? document.getElementById('capDaySelect').value : selectedDay;
+      document.getElementById('posterModalHeader').textContent = `${getDayDisplay(targetDay)} — ${currentLang === 'ar' ? 'البوستر اليومي' : 'DAILY POSTER'}`;
+      document.getElementById('posterDayLabel').textContent = targetDay;
+      document.getElementById('posterModal').dataset.day = targetDay;
+
+      const uploadLabel = document.getElementById('posterFileInput').parentElement;
+      uploadLabel.classList.toggle('hidden', !isCoachAuthorized);
+
+      const customImgData = customPosters[targetDay];
+      const imgWrap = document.getElementById('customPosterImageWrap');
+      const genCard = document.getElementById('generatedPosterCard');
+      const removeBtn = document.getElementById('removeCustomPosterBtn');
+
+      if (customImgData) {
+        document.getElementById('customPosterImg').src = customImgData;
+        imgWrap.classList.remove('hidden');
+        genCard.classList.add('hidden');
+        removeBtn.classList.toggle('hidden', !isCoachAuthorized);
+      } else {
+        imgWrap.classList.add('hidden');
+        genCard.classList.remove('hidden');
+        removeBtn.classList.add('hidden');
+
+        const list = WEEKLY_SCHEDULE[targetDay] || [];
+        document.getElementById('posterScheduleRows').innerHTML = list.map(c => `
+          <div class="flex items-center bg-cardDark/90 border border-gold/30 rounded overflow-hidden">
+            <div class="gold-gradient-bg slant-time text-obsidian font-display font-bold text-sm px-3 py-1.5 min-w-[68px] text-center">
+              ${c.time}
+            </div>
+            <div class="px-3 py-1.5 flex items-center gap-2.5 text-white font-display italic font-bold text-sm tracking-wide">
+              <i class="fa-solid ${c.icon} text-gold text-xs w-4 text-center"></i>
+              <span>${c.title}</span>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      const modal = document.getElementById('posterModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closePosterModal = function() {
+      const modal = document.getElementById('posterModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.handlePosterUpload = function(e) {
+      if (!isCoachAuthorized) return;
+      const file = e.target.files[0];
+      if (!file) return;
+      const targetDay = document.getElementById('posterModal').dataset.day || selectedDay;
+
+      const reader = new FileReader();
+      reader.onload = function(evt) {
+        const img = new Image();
+        img.onload = function() {
+          const canvas = document.createElement('canvas');
+          const maxWidth = 720;
+          const scale = Math.min(1, maxWidth / img.width);
+          canvas.width = img.width * scale;
+          canvas.height = img.height * scale;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          customPosters[targetDay] = canvas.toDataURL('image/jpeg', 0.78);
+          saveJsonStorage(STORAGE_KEYS.POSTERS, customPosters);
+          openPosterModal();
+          showToast(currentLang === 'ar' ? 'تم تحديث صورة البوستر!' : `${targetDay} poster updated!`);
+        };
+        img.src = evt.target.result;
+      };
+      reader.readAsDataURL(file);
+    };
+
+    window.removeCustomPoster = function() {
+      if (!isCoachAuthorized) return;
+      const targetDay = document.getElementById('posterModal').dataset.day || selectedDay;
+      delete customPosters[targetDay];
+      saveJsonStorage(STORAGE_KEYS.POSTERS, customPosters);
+      openPosterModal();
+      showToast(currentLang === 'ar' ? 'تمت استعادة البوستر الافتراضي.' : `Reset ${targetDay} to default poster.`);
+    };
+
+    // =========================================================================
+    // 8. COACH ADMIN DASHBOARD OPERATIONS (PROTECTED)
+    // =========================================================================
+    window.switchAdminTab = function(tab) {
+      if (!isCoachAuthorized) return;
+      document.getElementById('adminBookingsPanel').classList.toggle('hidden', tab !== 'bookings');
+      document.getElementById('adminCapacitiesPanel').classList.toggle('hidden', tab !== 'capacities');
+      document.getElementById('adminTeamPanel').classList.toggle('hidden', tab !== 'team');
+
+      ['bookings', 'capacities', 'team'].forEach(t => {
+        const btn = document.getElementById(`adminTab${t.charAt(0).toUpperCase() + t.slice(1)}Btn`);
+        btn.className = t === tab
+          ? 'shrink-0 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-gold text-obsidian'
+          : 'shrink-0 px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-cardDark text-gray-300 hover:text-white';
+      });
+
+      if (tab === 'capacities') renderCapacitiesEditor();
+    };
+
+    function renderAdminDashboard() {
+      if (!isCoachAuthorized) return;
+      const totalBookings = allBookings.length;
+      const totalGuests = allBookings.reduce((s, b) => s + Number(b.pax || 1), 0);
+      const checkedIn = allBookings.filter(b => b.checkedIn).length;
+
+      const dayCounts = {};
+      allBookings.forEach(b => { dayCounts[b.day] = (dayCounts[b.day] || 0) + Number(b.pax || 1); });
+      const topDayKey = Object.entries(dayCounts).sort((a, b) => b[1] - a[1])[0]?.[0];
+      const topDayLabel = topDayKey ? DAY_LABELS[topDayKey][currentLang] : '—';
+
+      document.getElementById('statTotalBookings').textContent = totalBookings;
+      document.getElementById('statTotalGuests').textContent = totalGuests;
+      document.getElementById('statCheckedIn').textContent = checkedIn;
+      document.getElementById('statTopDay').textContent = topDayLabel;
+
+      renderAdminTable();
+    }
+
+    window.renderAdminTable = function() {
+      if (!isCoachAuthorized) return;
+      const filterDay = document.getElementById('adminFilterDay').value;
+      const query = document.getElementById('adminSearchInput').value.trim().toLowerCase();
+
+      const filtered = allBookings.filter(b => {
+        const matchDay = filterDay === 'ALL' || b.day === filterDay;
+        const matchQuery = !query ||
+          (b.guestName || '').toLowerCase().includes(query) ||
+          (b.roomNumber || '').toLowerCase().includes(query) ||
+          (b.refId || '').toLowerCase().includes(query) ||
+          (b.classTitle || '').toLowerCase().includes(query) ||
+          (b.classTitleAr || '').toLowerCase().includes(query);
+        return matchDay && matchQuery;
+      });
+
+      const tbody = document.getElementById('adminBookingsBody');
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="9" class="py-8 text-center text-gray-400">${currentLang === 'ar' ? 'لا توجد حجوزات مطابقة.' : 'No reservations found.'}</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(b => {
+        const displayTitle = currentLang === 'ar' && b.classTitleAr ? b.classTitleAr : b.classTitle;
+        const displayDay = DAY_LABELS[b.day]?.[currentLang] || b.day;
+        return `
+          <tr class="hover:bg-white/5 transition">
+            <td class="py-3 px-4 font-mono text-xs text-gold font-bold">${b.refId}</td>
+            <td class="py-3 px-4 text-xs font-semibold text-gray-200">${displayDay} <span class="text-gold">${b.time}</span></td>
+            <td class="py-3 px-4 font-display font-bold text-white">${displayTitle}</td>
+            <td class="py-3 px-4 font-semibold text-white">${b.guestName}</td>
+            <td class="py-3 px-4 font-bold text-gold">${b.roomNumber}</td>
+            <td class="py-3 px-4 text-gray-200">${b.pax}</td>
+            <td class="py-3 px-4 text-xs text-gray-400">${b.phone || '—'}</td>
+            <td class="py-3 px-4 text-center">
+              <button onclick="toggleCheckIn('${b.refId}', ${!b.checkedIn})" class="px-2.5 py-1 rounded-full text-xs font-bold transition ${
+                b.checkedIn
+                  ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40'
+                  : 'bg-white/10 text-gray-300 hover:bg-gold/20 hover:text-gold'
+              }">
+                ${b.checkedIn ? (currentLang === 'ar' ? 'حضر ✓' : 'Checked In ✓') : (currentLang === 'ar' ? 'تسجيل حضور' : 'Check In')}
+              </button>
+            </td>
+            <td class="py-3 px-4 text-end">
+              <button onclick="adminDeleteBooking('${b.refId}')" class="text-red-400 hover:text-red-300 text-xs font-bold">
+                ${currentLang === 'ar' ? 'حذف' : 'Delete'}
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    };
+
+    window.toggleCheckIn = function(refId, nextState) {
+      if (!isCoachAuthorized) return;
+      const item = allBookings.find(b => b.refId === refId);
+      if (item) {
+        item.checkedIn = nextState;
+        saveAllBookings();
+        renderAdminDashboard();
+      }
+    };
+
+    window.adminDeleteBooking = function(refId) {
+      if (!isCoachAuthorized) return;
+      allBookings = allBookings.filter(b => b.refId !== refId);
+      saveAllBookings();
+      renderAdminDashboard();
+      renderSchedule();
+      showToast(currentLang === 'ar' ? 'تم حذف الحجز.' : 'Reservation deleted.');
+    };
+
+    window.renderCapacitiesEditor = function() {
+      const day = document.getElementById('capDaySelect').value;
+      const list = WEEKLY_SCHEDULE[day] || [];
+      document.getElementById('capacitiesList').innerHTML = list.map(cls => {
+        const cap = getClassCapacity(cls);
+        return `
+          <div class="bg-cardDark border border-white/10 rounded-xl p-3 flex items-center justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-gold">${cls.time}</span>
+              <div class="font-display font-bold text-sm text-white">${getClassDisplayTitle(cls)}</div>
+            </div>
+            <div class="flex items-center gap-2">
+              <label class="text-[11px] text-gray-400">${currentLang === 'ar' ? 'الحد:' : 'Max:'}</label>
+              <input
+                type="number"
+                min="1"
+                max="100"
+                value="${cap}"
+                onchange="saveClassCapacity('${cls.id}', this.value)"
+                class="w-16 bg-obsidian border border-gold/40 rounded-lg px-2 py-1 text-center text-sm font-bold text-white outline-none"
+              />
+            </div>
+          </div>
+        `;
+      }).join('');
+    };
+
+    window.saveClassCapacity = function(classId, val) {
+      if (!isCoachAuthorized) return;
+      const num = Math.max(1, Number(val) || 15);
+      customCapacities[classId] = num;
+      saveJsonStorage(STORAGE_KEYS.CAPACITIES, customCapacities);
+      renderSchedule();
+      showToast(currentLang === 'ar' ? 'تم تحديث سعة الحصة!' : 'Class capacity updated!');
+    };
+
+    // Walk-in guest booking by Coach
+    window.openWalkInModal = function() {
+      if (!isCoachAuthorized) return;
+      document.getElementById('walkInDaySelect').value = selectedDay;
+      populateWalkInClasses();
+      const modal = document.getElementById('walkInModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeWalkInModal = function() {
+      const modal = document.getElementById('walkInModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.populateWalkInClasses = function() {
+      const day = document.getElementById('walkInDaySelect').value;
+      const list = WEEKLY_SCHEDULE[day] || [];
+      document.getElementById('walkInClassSelect').innerHTML = list
+        .map(c => `<option value="${c.id}">${c.time} - ${getClassDisplayTitle(c)}</option>`)
+        .join('');
+    };
+
+    window.submitWalkInBooking = function(e) {
+      e.preventDefault();
+      if (!isCoachAuthorized) return;
+      const day = document.getElementById('walkInDaySelect').value;
+      const classId = document.getElementById('walkInClassSelect').value;
+      const cls = (WEEKLY_SCHEDULE[day] || []).find(c => c.id === classId);
+      if (!cls) return;
+
+      const guestName = document.getElementById('walkInName').value.trim();
+      const roomNumber = document.getElementById('walkInRoom').value.trim();
+      const pax = Number(document.getElementById('walkInPax').value || 1);
+      const refId = `RX-${Math.floor(1000 + Math.random() * 8999)}`;
+
+      allBookings.unshift({
+        refId,
+        day,
+        time: cls.time,
+        classId: cls.id,
+        classTitle: cls.title,
+        classTitleAr: cls.titleAr,
+        guestName,
+        roomNumber,
+        pax,
+        phone: 'Walk-In',
+        checkedIn: true,
+        createdAt: new Date().toISOString()
+      });
+      saveAllBookings();
+      renderAdminDashboard();
+      renderSchedule();
+
+      e.target.reset();
+      closeWalkInModal();
+      showToast(currentLang === 'ar' ? 'تمت إضافة النزيل وتسجيل حضوره!' : 'Walk-in guest added & checked in!');
+    };
+
+    window.exportBookingsCSV = function() {
+      if (!isCoachAuthorized) return;
+      if (allBookings.length === 0) {
+        showToast(currentLang === 'ar' ? 'لا توجد حجوزات لتصديرها حالياً.' : 'No bookings to export yet.');
+        return;
+      }
+      const headers = ['Pass ID', 'Day', 'Time', 'Class', 'Guest Name', 'Room Number', 'Guests', 'Notes/Phone', 'Checked In', 'Booked At'];
+      const rows = allBookings.map(b => [
+        b.refId,
+        b.day,
+        b.time,
+        `"${b.classTitle}"`,
+        `"${b.guestName}"`,
+        `"${b.roomNumber}"`,
+        b.pax,
+        `"${b.phone || ''}"`,
+        b.checkedIn ? 'YES' : 'NO',
+        b.createdAt
+      ]);
+
+      // UTF-8 BOM (\uFEFF) ensures Arabic guest names open cleanly in Excel
+      const csvContent = '\uFEFF' + [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `RIXOS_Fitness_Bookings_${new Date().toISOString().slice(0, 10)}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(currentLang === 'ar' ? 'تم تحميل ملف الإكسل (CSV)!' : 'Excel CSV file downloaded!');
+    };
+
+    // =========================================================================
+    // 9. QR CODE GENERATOR FOR GYM / POOL STANDS
+    // =========================================================================
+    window.openQrModal = function() {
+      const guestUrl = window.location.href.split('#')[0];
+      document.getElementById('shareableUrlInput').value = guestUrl;
+
+      new QRious({
+        element: document.getElementById('qrCanvas'),
+        value: guestUrl,
+        size: 200,
+        background: '#FFFFFF',
+        foreground: '#0B0B0D',
+        level: 'H'
+      });
+
+      const modal = document.getElementById('qrCodeModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    };
+
+    window.closeQrModal = function() {
+      const modal = document.getElementById('qrCodeModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+
+    window.copyGuestLink = function() {
+      const input = document.getElementById('shareableUrlInput');
+      input.select();
+      document.execCommand('copy');
+      showToast(currentLang === 'ar' ? 'تم نسخ رابط الحجز!' : 'Guest booking link copied!');
+    };
+
+    window.downloadQrPng = function() {
+      const canvas = document.getElementById('qrCanvas');
+      const link = document.createElement('a');
+      link.download = 'Rixos_Exclusive_Fitness_QR.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+      showToast(currentLang === 'ar' ? 'تم تحميل صورة الـ QR!' : 'QR Code PNG downloaded!');
+    };
+
+    // =========================================================================
+    // 10. BILINGUAL TOGGLE (AR/EN + RTL/LTR) & TOAST HELPER
+    // =========================================================================
+    function applyLanguageUI() {
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langBtnText').textContent = currentLang === 'en' ? 'عربي' : 'EN';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang][key]) {
+          el.textContent = I18N[currentLang][key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (I18N[currentLang][key]) {
+          el.placeholder = I18N[currentLang][key];
+        }
+      });
+
+      renderDayTabs();
+      renderSchedule();
+      if (isCoachAuthorized) {
+        renderAdminDashboard();
+      }
+    }
+
+    window.toggleLanguage = function() {
+      currentLang = currentLang === 'en' ? 'ar' : 'en';
+      localStorage.setItem(STORAGE_KEYS.LANG, currentLang);
+      applyLanguageUI();
+    };
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastText').textContent = msg;
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.add('hidden');
+        box.classList.remove('flex');
+      }, 3200);
+    }
+
+    // Initialize Standalone Bilingual App
+    applyLanguageUI();
+    updateMyBookingsBadge();
+  </script>
+</body>
+</html>
