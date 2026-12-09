@@ -79,4 +79,467 @@
             </svg>
             <span>CLUSIVE</span>
           </div>
-          <span class="text-[9px] sm:text-[11px]
+          <span class="text-[9px] sm:text-[11px] font-bold tracking-[0.22em] text-gray-200 uppercase mt-0.5">SPORTS CLUB</span>
+        </div>
+        <div class="h-8 sm:h-10 w-[1.5px] bg-gradient-to-b from-transparent via-gold to-transparent"></div>
+        <div class="flex flex-col items-center leading-none select-none">
+          <div class="flex items-center font-serif font-semibold text-base sm:text-xl tracking-[0.22em] text-white">
+            <span>RI<span class="text-gold">X</span>OS</span>
+          </div>
+          <span class="text-[8px] sm:text-[10px] font-semibold tracking-[0.24em] text-gray-300 uppercase mt-0.5">PREMIUM SEAGATE</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button onclick="toggleLang()" class="px-3 py-1.5 rounded-lg bg-gold/15 border border-gold text-xs sm:text-sm font-extrabold text-gold hover:bg-gold hover:text-obsidian transition">
+          <span id="langLabel">عربي</span>
+        </button>
+        <button onclick="openCoachAuth()" class="px-3 py-1.5 rounded-lg bg-cardDark border border-gold/40 hover:bg-gold hover:text-obsidian text-xs sm:text-sm font-bold text-gold transition flex items-center gap-1.5">
+          <i class="fa-solid fa-lock"></i>
+          <span id="coachBtnLabel">Coach Panel</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- GUEST VIEW -->
+  <main id="guestView" class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5 sm:py-8 space-y-6">
+    <section class="relative overflow-hidden rounded-2xl bg-charcoal border border-gold/30 p-5 sm:p-8 shadow-2xl">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold tracking-widest uppercase mb-2.5">
+        <i class="fa-solid fa-bolt"></i>
+        <span>RIXOS PREMIUM SEAGATE • EXCLUSIVE FITNESS</span>
+      </div>
+      <h1 class="font-display italic font-bold text-3xl sm:text-5xl tracking-tight uppercase leading-none">
+        <span class="text-white">DAILY</span> <span class="text-gold">PROGRAM</span>
+      </h1>
+      <p class="mt-2 text-xs sm:text-sm font-bold tracking-[0.22em] text-gray-300 uppercase">
+        MOVE • SWEAT • ACHIEVE
+      </p>
+    </section>
+
+    <section class="space-y-2">
+      <div id="dayTabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+    </section>
+
+    <section class="bg-charcoal/90 border border-white/10 rounded-2xl p-4 sm:p-6 shadow-xl space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+        <div class="gold-gradient-bg text-obsidian px-4 py-1.5 rounded-lg font-display font-bold text-lg sm:text-xl uppercase flex items-center gap-2">
+          <i class="fa-regular fa-calendar"></i>
+          <span id="activeDayName">SATURDAY</span>
+        </div>
+        <span id="syncStatusText" class="text-xs text-gold font-semibold">Live Sheet Sync Ready</span>
+      </div>
+
+      <div id="classesList" class="space-y-3"></div>
+    </section>
+
+    <!-- LIVE BOOKINGS BOARD FOR ALL VISITORS -->
+    <section class="bg-charcoal/90 border border-gold/30 rounded-2xl p-4 sm:p-6 shadow-xl space-y-4">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h2 class="font-display font-bold text-lg sm:text-xl text-gold uppercase flex items-center gap-2">
+          <i class="fa-solid fa-users-rectangle"></i>
+          <span id="liveBoardTitle">LIVE CONFIRMED BOOKINGS</span>
+        </h2>
+        <button onclick="refreshAllBookings()" class="px-3 py-1.5 rounded-lg bg-obsidian border border-gold/40 text-gold text-xs font-bold hover:bg-gold hover:text-obsidian transition">
+          <i class="fa-solid fa-rotate me-1"></i> Refresh
+        </button>
+      </div>
+      <div id="publicBookingsList" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+        <p class="text-gray-400 text-xs">Loading bookings...</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- COACH VIEW -->
+  <section id="coachView" class="hidden flex-1 max-w-6xl w-full mx-auto px-3 sm:px-6 py-6">
+    <div class="bg-charcoal border border-gold/40 rounded-2xl p-4 sm:p-6 shadow-2xl space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
+        <div>
+          <span class="text-gold text-xs font-bold uppercase tracking-widest">VERIFIED COACH ACCESS</span>
+          <h2 class="font-display font-bold text-2xl text-white uppercase">COACH DASHBOARD</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="exportCSV()" class="gold-btn px-4 py-2 rounded-xl text-xs font-bold uppercase">
+            <i class="fa-solid fa-file-excel me-1"></i> Export CSV
+          </button>
+          <button onclick="showGuestView()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold">
+            Guest View
+          </button>
+        </div>
+      </div>
+
+      <div class="overflow-x-auto rounded-xl border border-white/10">
+        <table class="w-full text-start border-collapse text-sm">
+          <thead>
+            <tr class="bg-obsidian text-gold text-xs uppercase border-b border-white/10">
+              <th class="py-3 px-3">Pass ID</th>
+              <th class="py-3 px-3">Day & Time</th>
+              <th class="py-3 px-3">Class</th>
+              <th class="py-3 px-3">Guest</th>
+              <th class="py-3 px-3">Room</th>
+              <th class="py-3 px-3">Pax</th>
+              <th class="py-3 px-3">Phone/Notes</th>
+              <th class="py-3 px-3 text-end">Action</th>
+            </tr>
+          </thead>
+          <tbody id="coachTableBody" class="divide-y divide-white/10 bg-cardDark/60"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING MODAL -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-3">
+    <div class="bg-charcoal border border-gold/50 rounded-2xl max-w-md w-full overflow-hidden shadow-2xl">
+      <div class="gold-gradient-bg px-5 py-4 flex items-center justify-between text-obsidian">
+        <h3 id="modalTitle" class="font-display font-bold text-xl uppercase">RESERVE SPOT</h3>
+        <button onclick="closeModal()" class="w-8 h-8 rounded-full bg-obsidian/15 flex items-center justify-center font-bold">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <form id="bookingForm" onsubmit="handleBookingSubmit(event)" class="p-5 space-y-4">
+        <div class="text-xs font-bold text-gold bg-obsidian px-3 py-2 rounded-lg border border-white/10">
+          <span id="modalDayTime">SATURDAY • 08:00</span>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-gray-300 mb-1">Guest Full Name *</label>
+          <input id="inpName" type="text" required placeholder="e.g. Ahmed Hassan" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-2.5 text-sm text-white outline-none" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold uppercase text-gray-300 mb-1">Room # *</label>
+            <input id="inpRoom" type="text" required placeholder="e.g. 2410" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-2.5 text-sm text-white outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase text-gray-300 mb-1">Guests</label>
+            <select id="inpPax" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-3 py-2.5 text-sm text-white outline-none">
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold uppercase text-gray-300 mb-1">Phone / WhatsApp / Notes</label>
+          <input id="inpPhone" type="text" placeholder="+20 100 000 0000" class="w-full bg-obsidian border border-white/15 focus:border-gold rounded-xl px-4 py-2.5 text-sm text-white outline-none" />
+        </div>
+
+        <button id="submitBtn" type="submit" class="w-full gold-btn py-3 rounded-xl font-display font-bold text-base uppercase">
+          CONFIRM BOOKING
+        </button>
+      </form>
+
+      <div id="successBox" class="hidden p-6 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 border border-emerald-400 text-emerald-400 flex items-center justify-center text-xl mx-auto">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h4 class="font-display font-bold text-xl text-white uppercase">BOOKING CONFIRMED</h4>
+        <p id="passSummary" class="text-xs text-gray-300 bg-obsidian p-3 rounded-xl border border-gold/30"></p>
+        <a id="waLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full py-2.5 rounded-xl bg-[#25D366] text-obsidian font-bold text-xs">
+          <i class="fa-brands fa-whatsapp text-base"></i> Share on WhatsApp
+        </a>
+        <button onclick="closeModal()" class="w-full py-2.5 rounded-xl bg-white/10 text-white font-bold text-xs">Done</button>
+      </div>
+    </div>
+  </div>
+  <!-- FOOTER -->
+  <footer class="mt-auto bg-obsidian border-t border-gold/25 py-4 px-4 text-center text-xs font-display font-bold tracking-widest uppercase text-gray-300">
+    STAY ACTIVE | STAY STRONG | STAY YOU
+  </footer>
+
+  <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxljVqhJdtkb9WZ5n4UhLJnyWkqZZID1CDd8aiZLZGXyP78aOgnrABAhop03gPkuXwS/exec';
+    const SPREADSHEET_ID = '1zZzrwkC1pojhkHG5PPQZezlR713It0xNJVufhiDm_ZjyXWtl9o9XxFap';
+
+    const DAYS = ['SATURDAY', 'SUNDAY', 'MONDAY', 'TUESDAY', 'WEDNESDAY', 'THURSDAY', 'FRIDAY'];
+    const SCHEDULE = {
+      SATURDAY: [
+        { time: '08:00', title: 'MORNING STRETCH', cap: 20 },
+        { time: '09:30', title: 'AQUA FITNESS', cap: 25 },
+        { time: '11:00', title: 'TRX SUSPENSION', cap: 16 },
+        { time: '16:00', title: 'BOXING WORKOUT', cap: 20 },
+        { time: '17:00', title: 'SPINNING CYCLE', cap: 18 }
+      ],
+      SUNDAY: [
+        { time: '08:30', title: 'YOGA FLOW', cap: 20 },
+        { time: '10:00', title: 'AQUA BOXING', cap: 20 },
+        { time: '16:30', title: 'KIDS JUMPING', cap: 20 },
+        { time: '17:30', title: 'FULL BODY STRENGTH', cap: 18 }
+      ],
+      MONDAY: [
+        { time: '08:00', title: 'MOBILITY & CORE', cap: 20 },
+        { time: '10:00', title: 'AQUA AEROBICS', cap: 25 },
+        { time: '16:00', title: 'SPINNING CYCLE', cap: 18 },
+        { time: '17:15', title: 'BOXING & CARDIO', cap: 20 }
+      ],
+      TUESDAY: [
+        { time: '08:30', title: 'PILATES', cap: 18 },
+        { time: '10:30', title: 'AQUA FITNESS', cap: 25 },
+        { time: '16:30', title: 'TRX TRAINING', cap: 16 },
+        { time: '17:30', title: 'KIDS FITNESS', cap: 20 }
+      ],
+      WEDNESDAY: [
+        { time: '08:00', title: 'SUNRISE STRETCH', cap: 20 },
+        { time: '10:00', title: 'AQUA BOXING', cap: 20 },
+        { time: '16:00', title: 'BOXING WORKOUT', cap: 20 },
+        { time: '17:15', title: 'SPINNING CYCLE', cap: 18 }
+      ],
+      THURSDAY: [
+        { time: '08:30', title: 'YOGA & BREATH', cap: 20 },
+        { time: '10:00', title: 'AQUA FITNESS', cap: 25 },
+        { time: '16:30', title: 'FUNCTIONAL CIRCUIT', cap: 18 },
+        { time: '17:30', title: 'KIDS JUMPING', cap: 20 }
+      ],
+      FRIDAY: [
+        { time: '09:00', title: 'WEEKEND STRETCH', cap: 20 },
+        { time: '10:30', title: 'AQUA PARTY', cap: 30 },
+        { time: '16:30', title: 'TEAM CHALLENGE', cap: 24 }
+      ]
+    };
+
+    let selectedDay = 'SATURDAY';
+    let selectedClass = null;
+    let bookings = [];
+    let isAr = false;
+    let coachUnlocked = false;
+    let passcode = localStorage.getItem('rixos_coach_pass') || 'RIXOS2026';
+
+    function toggleLang() {
+      isAr = !isAr;
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('langLabel').textContent = isAr ? 'EN' : 'عربي';
+      document.getElementById('liveBoardTitle').textContent = isAr ? 'الحجوزات المؤكدة المباشرة للزوار' : 'LIVE CONFIRMED BOOKINGS';
+      renderDays();
+      renderClasses();
+      renderPublicBookings();
+      renderCoachTable();
+    }
+
+    function renderDays() {
+      const box = document.getElementById('dayTabs');
+      box.innerHTML = DAYS.map(d => {
+        const active = d === selectedDay;
+        return `<button onclick="selectDay('${d}')" class="shrink-0 px-4 py-2 rounded-xl text-xs font-display font-bold uppercase transition ${active ? 'gold-gradient-bg text-obsidian shadow' : 'bg-charcoal text-gray-300 border border-white/10 hover:border-gold/40'}">${d}</button>`;
+      }).join('');
+      document.getElementById('activeDayName').textContent = selectedDay;
+    }
+
+    function selectDay(day) {
+      selectedDay = day;
+      renderDays();
+      renderClasses();
+    }
+
+    function getBookedPaxFor(day, time, title) {
+      return bookings
+        .filter(b => b.day === day && b.time === time && b.className === title)
+        .reduce((sum, b) => sum + (Number(b.pax) || 1), 0);
+    }
+
+    function renderClasses() {
+      const list = document.getElementById('classesList');
+      const items = SCHEDULE[selectedDay] || [];
+      list.innerHTML = items.map(item => {
+        const booked = getBookedPaxFor(selectedDay, item.time, item.title);
+        const left = Math.max(0, item.cap - booked);
+        return `
+          <div class="bg-obsidian border border-white/10 hover:border-gold/40 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition">
+            <div class="flex items-center gap-4">
+              <span class="px-3 py-1.5 rounded-lg bg-gold/15 border border-gold/40 text-gold font-display font-bold text-sm">${item.time}</span>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white uppercase">${item.title}</h3>
+                <p class="text-xs text-gray-400">${left} ${isAr ? 'مكان متاح' : 'spots left'} / ${item.cap}</p>
+              </div>
+            </div>
+            <button onclick="openBooking('${item.time}', '${item.title.replace(/'/g, "\\'")}', ${left})" ${left <= 0 ? 'disabled' : ''} class="gold-btn px-5 py-2.5 rounded-xl font-display font-bold text-xs uppercase">
+              ${left <= 0 ? (isAr ? 'مكتمل' : 'FULL') : (isAr ? 'احجز الآن' : 'BOOK NOW')}
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openBooking(time, title, left) {
+      selectedClass = { day: selectedDay, time, title, left };
+      document.getElementById('modalTitle').textContent = title;
+      document.getElementById('modalDayTime').textContent = `${selectedDay} • ${time}`;
+      document.getElementById('bookingForm').reset();
+      document.getElementById('bookingForm').classList.remove('hidden');
+      document.getElementById('successBox').classList.add('hidden');
+      document.getElementById('bookingModal').classList.remove('hidden');
+      document.getElementById('bookingModal').classList.add('flex');
+    }
+
+    function closeModal() {
+      document.getElementById('bookingModal').classList.add('hidden');
+      document.getElementById('bookingModal').classList.remove('flex');
+    }
+
+    async function handleBookingSubmit(e) {
+      e.preventDefault();
+      if (!selectedClass) return;
+
+      const btn = document.getElementById('submitBtn');
+      btn.disabled = true;
+
+      const payload = {
+        passId: 'RX-' + Math.floor(1000 + Math.random() * 9000),
+        day: selectedClass.day,
+        time: selectedClass.time,
+        className: selectedClass.title,
+        guestName: document.getElementById('inpName').value.trim(),
+        room: document.getElementById('inpRoom').value.trim(),
+        pax: Number(document.getElementById('inpPax').value) || 1,
+        phone: document.getElementById('inpPhone').value.trim()
+      };
+
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+      } catch (err) {
+        console.error(err);
+      }
+
+      bookings.unshift(payload);
+      renderClasses();
+      renderPublicBookings();
+      renderCoachTable();
+
+      document.getElementById('bookingForm').classList.add('hidden');
+      document.getElementById('successBox').classList.remove('hidden');
+      document.getElementById('passSummary').innerHTML = `
+        <strong>Pass:</strong> ${payload.passId}<br>
+        <strong>Class:</strong> ${payload.className} (${payload.day} • ${payload.time})<br>
+        <strong>Guest:</strong> ${payload.guestName} | <strong>Room:</strong> ${payload.room} | <strong>Pax:</strong> ${payload.pax}
+      `;
+
+      const waText = encodeURIComponent(
+        `EXCLUSIVE SPORTS CLUB — Rixos Premium Seagate\nPass: ${payload.passId}\nClass: ${payload.className}\nDay & Time: ${payload.day} • ${payload.time}\nGuest: ${payload.guestName}\nRoom: ${payload.room} (${payload.pax} Pax)`
+      );
+      document.getElementById('waLink').href = `https://wa.me/?text=${waText}`;
+      btn.disabled = false;
+
+      setTimeout(refreshAllBookings, 1200);
+    }
+
+    function renderPublicBookings() {
+      const box = document.getElementById('publicBookingsList');
+      if (!bookings.length) {
+        box.innerHTML = `<p class="text-gray-400 text-xs">${isAr ? 'لا توجد حجوزات مسجلة حتى الآن.' : 'No bookings recorded yet.'}</p>`;
+        return;
+      }
+      box.innerHTML = bookings.map(b => `
+        <div class="bg-obsidian border border-white/10 rounded-xl p-3.5 flex items-center justify-between gap-2">
+          <div>
+            <div class="font-bold text-white">${b.guestName || 'Guest'} <span class="text-gold text-xs">(${b.pax || 1} Pax)</span></div>
+            <div class="text-xs text-gold font-semibold mt-0.5">${b.className}</div>
+            <div class="text-[11px] text-gray-400">${b.day} • ${b.time}</div>
+          </div>
+          <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-gold/15 text-gold border border-gold/30">${b.passId || 'RX'}</span>
+        </div>
+      `).join('');
+    }
+
+    function openCoachAuth() {
+      if (coachUnlocked) {
+        showCoachView();
+        return;
+      }
+      const entered = prompt(isAr ? 'أدخل رمز الكووتش:' : 'Enter Coach Passcode:');
+      if (entered === passcode) {
+        coachUnlocked = true;
+        showCoachView();
+      } else if (entered !== null) {
+        alert(isAr ? 'رمز غير صحيح' : 'Incorrect passcode');
+      }
+    }
+
+    function showCoachView() {
+      document.getElementById('guestView').classList.add('hidden');
+      document.getElementById('coachView').classList.remove('hidden');
+      renderCoachTable();
+    }
+
+    function showGuestView() {
+      document.getElementById('coachView').classList.add('hidden');
+      document.getElementById('guestView').classList.remove('hidden');
+    }
+
+    function renderCoachTable() {
+      const tbody = document.getElementById('coachTableBody');
+      if (!bookings.length) {
+        tbody.innerHTML = `<tr><td colspan="8" class="py-6 text-center text-gray-400">No bookings found</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = bookings.map((b, i) => `
+        <tr>
+          <td class="py-2.5 px-3 font-mono text-xs text-gold">${b.passId || ''}</td>
+          <td class="py-2.5 px-3 text-xs">${b.day} • ${b.time}</td>
+          <td class="py-2.5 px-3 font-semibold text-white">${b.className}</td>
+          <td class="py-2.5 px-3">${b.guestName}</td>
+          <td class="py-2.5 px-3">${b.room}</td>
+          <td class="py-2.5 px-3">${b.pax}</td>
+          <td class="py-2.5 px-3 text-xs text-gray-300">${b.phone || ''}</td>
+          <td class="py-2.5 px-3 text-end">
+            <button onclick="deleteBooking(${i})" class="px-2.5 py-1 rounded bg-red-500/20 text-red-300 text-xs hover:bg-red-500/30">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function deleteBooking(index) {
+      bookings.splice(index, 1);
+      renderClasses();
+      renderPublicBookings();
+      renderCoachTable();
+    }
+
+    function exportCSV() {
+      const headers = ['PassID', 'Day', 'Time', 'Class', 'GuestName', 'Room', 'Pax', 'Phone'];
+      const rows = bookings.map(b => headers.map(h => `"${String(b[h.charAt(0).toLowerCase() + h.slice(1)] || b[h] || '').replace(/"/g, '""')}"`).join(','));
+      const csv = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'rixos_sports_club_bookings.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    async function refreshAllBookings() {
+      const statusEl = document.getElementById('syncStatusText');
+      try {
+        const res = await fetch(`${SCRIPT_URL}?action=list`);
+        const data = await res.json();
+        if (data && Array.isArray(data.bookings)) {
+          bookings = data.bookings;
+          renderClasses();
+          renderPublicBookings();
+          renderCoachTable();
+          statusEl.textContent = isAr ? 'تم التحديث من Google Sheet' : 'Synced with Google Sheet';
+        }
+      } catch (err) {
+        statusEl.textContent = isAr ? 'وضع العرض المحلي' : 'Local / Offline View';
+      }
+    }
+
+    renderDays();
+    renderClasses();
+    renderPublicBookings();
+    refreshAllBookings();
+  </script>
+</body>
+</html>
